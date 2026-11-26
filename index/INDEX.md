@@ -78,6 +78,19 @@ Originais intactos em `raw/` — nunca modificar. Markdown em `md/`.
 - `dred-api.html` — https://learn.microsoft.com/en-us/windows/win32/api/d3d12/ns-d3d12-d3d12_device_removed_extended_data1
 - `directstorage-gdk.html` — https://learn.microsoft.com/en-us/gaming/gdk/docs/features/console/storage/directstorage/directstorage-overview?view=gdk-2610
 - `workgraphs-spec.html` — https://microsoft.github.io/DirectX-Specs/d3d/WorkGraphs.html
+- **Lote 3 (memória/ReBAR/residency):**
+- `d3d12-gpu-upload-heaps.html` — spec oficial: ReBAR expõe VRAM via `D3D12_HEAP_TYPE_GPU_UPLOAD` / `L1+WRITE_COMBINE`
+- `resizable-bar-support.html` — suporte WDDM a ReBAR (CPUVisible segment)
+- `gpu-segments.html` — segmentos de memória do VidMm
+- `cpu-host-aperture.html` — CPU host aperture (BAR programável sem ReBAR)
+- `d3d12-residency.html` — MakeResident/Evict/SetResidencyPriority
+- `d3d12-memory-strategies.html` — estratégias de memória D3D12
+- `d3d12-suballocation.html` — suballocação dentro de heaps
+- `sampler-feedback-spec.html` — spec D3D12 Sampler Feedback (= SFS do Xbox em PC)
+- `meshshader-spec.html` — spec D3D12 Mesh Shaders
+- `directstorage-devguidance.md` — DeveloperGuidance oficial DirectStorage (GitHub raw)
+- `directstorage-1.1.html` — DirectStorage 1.1: GPU decompression (GDeflate)
+- `xbox-gdk-memory.html` — **capítulo de memória do GDK console** (o "manual do devkit" público — 139KB de texto)
 
 ## 10. gcn3-instruction-set-architecture.pdf
 - **URL**: https://www.amd.com/system/files/TechDocs/gcn3-instruction-set-architecture.pdf (baixado via web.archive.org — amd.com bloqueia download direto)
