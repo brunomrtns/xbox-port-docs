@@ -1,0 +1,1090 @@
+ <!DOCTYPE html>
+		<html
+			class="layout layout-single    hub show-breadcrumb default-focus"
+			lang="en-us"
+			dir="ltr"
+			data-authenticated="false"
+			data-auth-status-determined="false"
+			data-target="docs"
+			x-ms-format-detection="none"
+		>
+			
+		<head>
+			<title>XBOX game development documentation - Microsoft Game Dev | Microsoft Learn</title>
+			<meta charset="utf-8" />
+			<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+			<meta name="color-scheme" content="light dark" />
+
+			<meta name="description" content="Learn how to develop XBOX games using Microsoft tools, products, and services. Get documentation, example code, tutorials, and more. Access to some content requires membership in an XBOX NDA developer program. Contact your publisher or your XBOX program representative if you need direct access. Not in the program? Join the ID@XBOX program to gain access today!# Required; article description that is displayed in search results." />
+			<link rel="canonical" href="https://learn.microsoft.com/en-us/xbox/" /> 
+
+			<!-- Non-customizable open graph and sharing-related metadata -->
+			<meta name="twitter:card" content="summary_large_image" />
+			<meta name="twitter:site" content="@MicrosoftLearn" />
+			<meta property="og:type" content="website" />
+			<meta property="og:image:alt" content="Microsoft Learn" />
+			<meta property="og:image" content="https://learn.microsoft.com/en-us/media/open-graph-image.png" />
+			<!-- Page specific open graph and sharing-related metadata -->
+			<meta property="og:title" content="XBOX game development documentation - Microsoft Game Dev" />
+			<meta property="og:url" content="https://learn.microsoft.com/en-us/xbox/" />
+			<meta property="og:description" content="Learn how to develop XBOX games using Microsoft tools, products, and services. Get documentation, example code, tutorials, and more. Access to some content requires membership in an XBOX NDA developer program. Contact your publisher or your XBOX program representative if you need direct access. Not in the program? Join the ID@XBOX program to gain access today!# Required; article description that is displayed in search results." />
+			<meta name="platform_id" content="135822e2-2dbd-9ac7-a945-982f6b8db349" /> <meta name="scope" content="Microsoft Game Development Kit,Microsoft Game Development Kit NDA,PlayFab,Game Publishing Guide,Gaming" />
+			<meta name="locale" content="en-us" />
+			 
+			<meta name="uhfHeaderId" content="MSDocsHeader-Gaming" />
+
+			<meta name="page_type" content="hub" />
+
+			<!--page specific meta tags-->
+			
+
+			<!-- custom meta tags -->
+			
+		<meta name="summary" content="XBOX game development documentation to develop and publish XBOX games using Microsoft products, tools, and services." />
+	
+		<meta name="schema" content="Hub" />
+	
+		<meta name="breadcrumb_path" content="/gaming/breadcrumb/toc.json" />
+	
+		<meta name="feedback_system" content="Standard" />
+	
+		<meta name="ms.service" content="microsoft-game-development-kit" />
+	
+		<meta name="author" content="edigonzales" />
+	
+		<meta name="ms.author" content="edigonzales" />
+	
+		<meta name="ms.topic" content="hub-page" />
+	
+		<meta name="services" content="XBOX" />
+	
+		<meta name="ms.date" content="2026-08-14T00:00:00Z" />
+	
+		<meta name="document_id" content="cd995570-15bb-a9a1-84ce-b3b7d366cafe" />
+	
+		<meta name="document_version_independent_id" content="cd995570-15bb-a9a1-84ce-b3b7d366cafe" />
+	
+		<meta name="updated_at" content="2026-08-18T20:15:00Z" />
+	
+		<meta name="original_content_git_url" content="https://github.com/MicrosoftDocs/gaming-docs-pr/blob/live/gaming/index.yml" />
+	
+		<meta name="gitcommit" content="https://github.com/MicrosoftDocs/gaming-docs-pr/blob/ad3b9eac2c1181dda3243597e57cf6ce7a3198c3/gaming/index.yml" />
+	
+		<meta name="git_commit_id" content="ad3b9eac2c1181dda3243597e57cf6ce7a3198c3" />
+	
+		<meta name="site_name" content="Docs" />
+	
+		<meta name="depot_name" content="Learn.gamingdocs" />
+	
+		<meta name="feedback_product_url" content="" />
+	
+		<meta name="feedback_help_link_type" content="" />
+	
+		<meta name="feedback_help_link_url" content="" />
+	
+		<meta name="asset_id" content="index" />
+	
+		<meta name="moniker_range_name" content="" />
+	
+		<meta name="item_type" content="Content" />
+	
+		<meta name="source_path" content="gaming/index.yml" />
+	
+		<meta name="github_feedback_content_git_url" content="https://github.com/MicrosoftDocs/gaming-docs-pr/blob/live/gaming/index.yml" />
+	
+		<meta name="markdown_url" content="https://learn.microsoft.com/en-us/xbox/?accept=text/markdown" />
+	 
+		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/4c704074-ee4c-4799-8d23-22abd3cc0cb7" data-source="generated" />
+	
+		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b" data-source="generated" />
+	
+		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8" data-source="generated" />
+	
+		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/b7948792-16c1-4185-9e5f-9f44e022a264" data-source="generated" />
+	
+		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33" data-source="generated" />
+	
+		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8" data-source="generated" />
+	
+
+			<!-- Apply persisted/system theme before first paint to prevent wrong-theme flash when scripts are deferred. -->
+			<script id="theme-preference">
+				(function () {
+			try {
+				var stored = localStorage.getItem('theme');
+				var theme = /^(light|dark|high-contrast)$/.test(stored)
+					? stored
+					: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+				document.documentElement.classList.add('theme-' + theme);
+			} catch (e) {}
+		})();;
+			</script>
+
+			<script id="atlas-layout-preferences">
+				(function () {
+			try {
+				var state = JSON.parse(localStorage.getItem('atlas-layout-preferences') || '{}');
+				var view = state["Hub"] || {};
+				var excludesKey = "";
+				var blocked = {};
+				if (excludesKey) {
+					var exclusions = JSON.parse(localStorage.getItem('atlas-layout-exclusions') || '{}');
+					if (Object.prototype.hasOwnProperty.call(exclusions, excludesKey)) {
+						var scoped = exclusions[excludesKey];
+						if (scoped) {
+							if (typeof scoped === 'object') blocked = scoped;
+						}
+					}
+				}
+				var html = document.documentElement;
+				for (var c in view) {
+					if (Object.prototype.hasOwnProperty.call(blocked, c)) continue;
+					if (view[c]) html.classList.add(c);
+					else html.classList.remove(c);
+				}
+			} catch (e) {}
+		})();;
+			</script>
+
+			<!-- assets and js globals -->
+			
+			<link rel="stylesheet" href="/static/assets/0.4.03603.8379-b7d5d6ac/styles/site.css" />
+			
+			<script src="https://wcpstatic.microsoft.com/mscc/lib/v2/wcp-consent.js"></script>
+			<!-- Keep this URL in sync with oneDSScriptSelector in instrumentation/one-ds.ts. -->
+			<script async src="https://js.monitor.azure.com/scripts/c/ms.jsll-4.min.js"></script>
+			
+
+			<!-- msdocs global object -->
+			<script id="msdocs-script">
+		var msDocs = {
+  "environment": {
+    "accessLevel": "online",
+    "azurePortalHostname": "portal.azure.com",
+    "reviewFeatures": false,
+    "supportLevel": "production",
+    "systemContent": true,
+    "siteName": "learn",
+    "legacyHosting": false
+  },
+  "data": {
+    "contentLocale": "en-us",
+    "contentDir": "ltr",
+    "userLocale": "en-us",
+    "userDir": "ltr",
+    "pageTemplate": "Hub",
+    "layoutStateStorageKey": "Hub",
+    "brand": "xbox",
+    "context": {},
+    "standardFeedback": false,
+    "showFeedbackReport": false,
+    "feedbackHelpLinkType": "",
+    "feedbackHelpLinkUrl": "",
+    "feedbackSystem": "Standard",
+    "feedbackGitHubRepo": "",
+    "feedbackProductUrl": "",
+    "extendBreadcrumb": false,
+    "isEditDisplayable": false,
+    "isPrivateUnauthorized": false,
+    "hideViewSource": false,
+    "isPermissioned": false,
+    "hasRecommendations": false
+  },
+  "functions": {}
+};;
+	</script>
+
+			<!-- base scripts, msdocs global should be before this -->
+			<script
+				src="/static/assets/0.4.03603.8379-b7d5d6ac/scripts/en-us/index-docs.js"
+				async
+			></script>
+			
+
+			<!-- json-ld -->
+			
+		</head>
+	
+			<body
+				id="body"
+				data-bi-name="body"
+				class="layout-body "
+				lang="en-us"
+				dir="ltr"
+			>
+				<header class="layout-body-header background-color-body-medium">
+		<div class="header-holder has-default-focus">
+			
+		<a
+			href="#main"
+			
+			style="z-index: 1070"
+			class="outline-color-text visually-hidden-until-focused position-fixed inner-focus focus-visible top-0 left-0 right-0 padding-xs text-align-center background-color-body"
+			
+		>
+			Skip to main content
+		</a>
+	
+
+			<div hidden id="cookie-consent-holder" data-test-id="cookie-consent-container"></div>
+			<!-- Unsupported browser warning -->
+			<div
+				id="unsupported-browser"
+				style="background-color: white; color: black; padding: 16px; border-bottom: 1px solid grey;"
+				hidden
+			>
+				<div style="max-width: 800px; margin: 0 auto;">
+					<p style="font-size: 24px">This browser is no longer supported.</p>
+					<p style="font-size: 16px; margin-top: 16px;">
+						Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support.
+					</p>
+					<div style="margin-top: 12px;">
+						<a
+							href="https://go.microsoft.com/fwlink/p/?LinkID=2092881 "
+							style="background-color: #0078d4; border: 1px solid #0078d4; color: white; padding: 6px 12px; border-radius: 2px; display: inline-block;"
+						>
+							Download Microsoft Edge
+						</a>
+						<a
+							href="https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge"
+							style="background-color: white; padding: 6px 12px; border: 1px solid #505050; color: #171717; border-radius: 2px; display: inline-block;"
+						>
+							More info about Internet Explorer and Microsoft Edge
+						</a>
+					</div>
+				</div>
+			</div>
+			<!-- site header -->
+			<div
+				id="ms--site-header"
+				data-test-id="site-header-wrapper"
+				itemscope="itemscope"
+				itemtype="http://schema.org/Organization"
+			>
+				<div
+					id="ms--mobile-nav"
+					class="site-header display-none-tablet padding-inline-none gap-none"
+					data-bi-name="mobile-header"
+					data-test-id="mobile-header"
+				></div>
+				<div
+					id="ms--primary-nav"
+					class="site-header display-none display-flex-tablet"
+					data-bi-name="L1-header"
+					data-test-id="primary-header"
+				></div>
+				<div
+					id="ms--secondary-nav"
+					class="site-header display-none display-flex-tablet"
+					data-bi-name="L2-header"
+					data-test-id="secondary-header"
+					
+				></div>
+			</div>
+			
+		<!-- banner -->
+		<div data-banner>
+			<div id="disclaimer-holder"></div>
+			
+		</div>
+		<!-- banner end -->
+	
+		</div>
+	</header>
+				 
+
+				<main
+					id="main"
+					role="main"
+					class="layout-body-main "
+					data-bi-name="content"
+					lang="en-us"
+					dir="ltr"
+				>
+					
+			<div data-main-column class=" ">
+				 <div id="ms--hub-page-content">
+	<section id="hero" data-bi-name="hero" class="hero  has-background-xbox has-text-xbox-invert background-image-pattern-plus hero-xs background-image-pattern background-size-200">
+		<div class="hero-content">
+			<h1 id="hero-title" class="title is-1">XBOX Documentation Hub</h1>
+				<p>XBOX game development documentation to develop and publish XBOX games using Microsoft products, tools, and services.</p>
+		</div>
+	</section>
+
+
+		<section id="product-directory" data-bi-name="product-directory">
+			<div class="uhf-container anchor-headings padding-block-lg">
+	<h2 class="title is-2 is-responsive margin-top-none ">Develop and publish games with XBOX</h2>
+	<p class="margin-top-none margin-bottom-sm">Learn how to build, launch, and operate games on XBOX using game development tools and services. Explore technical information and product documentation for XBOX GDK, PlayFab, Windows, and publishing workflows — designed to support every stage of modern game development from building and testing to publishing, live operations, and growth.</p>
+<div class="columns">
+	<div id="tabpanel" role="tabpanel" class="column">
+		<div id="product-cards" class="columns is-multiline " data-bi-name="hub-product-cards">
+				<div class="column is-6-tablet is-3-desktop item-column" data-categories="">
+						<div data-bi-name="product-card" class=" card position-relative is-full-height" aria-labelledby="xbox-game-development-kit-(gdk)-0">
+							<div class="card-content">
+									<img src="/en-us/gaming/icons/icon-gdk.svg" alt="" loading="lazy" class="image is-48x48 margin-bottom-xxs" data-linktype="absolute-path">
+								<a id="xbox-game-development-kit-(gdk)-0" href="/en-us/gaming/gdk/" class="card-title has-external-link-indicator stretched-link" data-linktype="absolute-path">XBOX Game Development Kit (GDK)</a>
+								<p class="card-content-description">Learn how to use the XBOX Game Development Kit (GDK) to develop games on XBOX and Windows</p>
+							</div>
+						</div>
+				</div>
+				<div class="column is-6-tablet is-3-desktop item-column" data-categories="">
+						<div data-bi-name="product-card" class=" card position-relative is-full-height" aria-labelledby="playfab-1">
+							<div class="card-content">
+									<img src="/en-us/gaming/icons/playfab.svg" alt="" loading="lazy" class="image is-48x48 margin-bottom-xxs" data-linktype="absolute-path">
+								<a id="playfab-1" href="/en-us/gaming/playfab/" class="card-title has-external-link-indicator stretched-link" data-linktype="absolute-path">PlayFab</a>
+								<p class="card-content-description">Learn how to build and manage engaging games using PlayFab services</p>
+							</div>
+						</div>
+				</div>
+				<div class="column is-6-tablet is-3-desktop item-column" data-categories="">
+						<div data-bi-name="product-card" class=" card position-relative is-full-height" aria-labelledby="xbox-game-publishing-guide-2">
+							<div class="card-content">
+									<img src="/en-us/gaming/icons/xbox.svg" alt="" loading="lazy" class="image is-48x48 margin-bottom-xxs" data-linktype="absolute-path">
+								<a id="xbox-game-publishing-guide-2" href="/en-us/gaming/game-publishing/" class="card-title has-external-link-indicator stretched-link" data-linktype="absolute-path">XBOX Game Publishing Guide</a>
+								<p class="card-content-description">Learn and understand what it takes to ship a game on XBOX</p>
+							</div>
+						</div>
+				</div>
+				<div class="column is-6-tablet is-3-desktop item-column" data-categories="">
+						<div data-bi-name="product-card" class=" card position-relative is-full-height" aria-labelledby="partner-center-3">
+							<div class="card-content">
+									<img src="/en-us/gaming/icons/microsoft-logo_rgb.svg" alt="" loading="lazy" class="image is-48x48 margin-bottom-xxs" data-linktype="absolute-path">
+								<a id="partner-center-3" href="/en-us/partner-center/" class="card-title has-external-link-indicator stretched-link" data-linktype="absolute-path">Partner Center</a>
+								<p class="card-content-description">Partner Center makes it easier for Microsoft partners to manage their relationship with Microsoft and their customers</p>
+							</div>
+						</div>
+				</div>
+				<div class="column is-6-tablet is-3-desktop item-column" data-categories="">
+						<div data-bi-name="product-card" class=" card position-relative is-full-height" aria-labelledby="azure-gaming-4">
+							<div class="card-content">
+									<img src="/en-us/gaming/icons/azure.svg" alt="" loading="lazy" class="image is-48x48 margin-bottom-xxs" data-linktype="absolute-path">
+								<a id="azure-gaming-4" href="/en-us/gaming/azure/" class="card-title has-external-link-indicator stretched-link" data-linktype="absolute-path">Azure Gaming</a>
+								<p class="card-content-description">Learn how to build games using Microsoft Azure services</p>
+							</div>
+						</div>
+				</div>
+				<div class="column is-6-tablet is-3-desktop item-column" data-categories="">
+						<div data-bi-name="product-card" class=" card position-relative is-full-height" aria-labelledby="xbox-accessibility-and-sustainability-5">
+							<div class="card-content">
+									<img src="/en-us/gaming/icons/icon-xcloud.svg" alt="" loading="lazy" class="image is-48x48 margin-bottom-xxs" data-linktype="absolute-path">
+								<a id="xbox-accessibility-and-sustainability-5" href="/en-us/gaming/game-dev" class="card-title has-external-link-indicator stretched-link" data-linktype="absolute-path">XBOX Accessibility and Sustainability</a>
+								<p class="card-content-description">Learn how to create more accessible games and minimize the environmental impact of gaming</p>
+							</div>
+						</div>
+				</div>
+				<div class="column is-6-tablet is-3-desktop item-column" data-categories="">
+						<div data-bi-name="product-card" class=" card position-relative is-full-height" aria-labelledby="xbox-game-dev-(website)-6">
+							<div class="card-content">
+									<img src="/en-us/gaming/icons/icon-gamedev.svg" alt="" loading="lazy" class="image is-48x48 margin-bottom-xxs" data-linktype="absolute-path">
+								<a id="xbox-game-dev-(website)-6" href="https://developer.microsoft.com/en-us/games/" class="card-title has-external-link-indicator stretched-link" data-linktype="external">XBOX Game Dev (website)</a>
+								<p class="card-content-description">Get the latest XBOX Game Dev news</p>
+							</div>
+						</div>
+				</div>
+		</div>
+	</div>
+</div>
+			</div>
+		</section>
+
+		<section id="conceptual-content" data-bi-name="conceptual-content" class="padding-block-lg">
+			<div class="uhf-container anchor-headings">
+	<h2 class="title is-2 is-responsive margin-top-none margin-bottom-sm">Develop</h2>
+<div class="columns is-multiline">
+		<div class="column is-6-tablet is-3-desktop">
+			<article data-bi-name="card" class="card is-full-height">
+				<div class="card-content">
+					<h3 class="card-title color-text font-size-lg">XBOX Game Development Kit (GDK)</h3>
+					<ul class="has-line-height-reset margin-left-none margin-bottom-none margin-top-xs">
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-get-started"></span>
+									</span>
+									<a href="/en-us/gaming/gdk/docs/gdk-dev/gdk-dev-index" class="has-external-link-indicator" data-linktype="absolute-path">Learn about the XBOX GDK</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-concept"></span>
+									</span>
+									<a href="/en-us/gaming/gdk/docs/features/features-index" class="has-external-link-indicator" data-linktype="absolute-path">Build and Develop</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-concept"></span>
+									</span>
+									<a href="/en-us/gaming/gdk/docs/tools/tools-index" class="has-external-link-indicator" data-linktype="absolute-path">Optimize and Validate</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-concept"></span>
+									</span>
+									<a href="/en-us/gaming/gdk/docs/store/store-index" class="has-external-link-indicator" data-linktype="absolute-path">Publish and Ship (XBOX Requirements)</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-reference"></span>
+									</span>
+									<a href="/en-us/gaming/gdk/docs/reference/gc-reference-toc" class="has-external-link-indicator" data-linktype="absolute-path">References</a>
+								</div>
+							</li>
+					</ul>
+				</div>
+			</article>
+		</div>
+		<div class="column is-6-tablet is-3-desktop">
+			<article data-bi-name="card" class="card is-full-height">
+				<div class="card-content">
+					<h3 class="card-title color-text font-size-lg">PlayFab</h3>
+					<ul class="has-line-height-reset margin-left-none margin-bottom-none margin-top-xs">
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-deploy"></span>
+									</span>
+									<a href="/en-us/gaming/playfab/identity" class="has-external-link-indicator" data-linktype="absolute-path">Identity</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-deploy"></span>
+									</span>
+									<a href="/en-us/gaming/playfab/live-service-management/" class="has-external-link-indicator" data-linktype="absolute-path">Live Service Management</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-deploy"></span>
+									</span>
+									<a href="/en-us/gaming/playfab/economy-monetization/" class="has-external-link-indicator" data-linktype="absolute-path">Economy, Monetization, and UGC</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-deploy"></span>
+									</span>
+									<a href="/en-us/gaming/playfab/multiplayer/" class="has-external-link-indicator" data-linktype="absolute-path">Multiplayer</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-deploy"></span>
+									</span>
+									<a href="/en-us/gaming/playfab/community/" class="has-external-link-indicator" data-linktype="absolute-path">Community</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-deploy"></span>
+									</span>
+									<a href="/en-us/gaming/playfab/player-progression/" class="has-external-link-indicator" data-linktype="absolute-path">Player Progression</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-deploy"></span>
+									</span>
+									<a href="/en-us/gaming/playfab/data-analytics/" class="has-external-link-indicator" data-linktype="absolute-path">Game Data</a>
+								</div>
+							</li>
+					</ul>
+				</div>
+			</article>
+		</div>
+		<div class="column is-6-tablet is-3-desktop">
+			<article data-bi-name="card" class="card is-full-height">
+				<div class="card-content">
+					<h3 class="card-title color-text font-size-lg">XBOX Game Accessibility</h3>
+					<ul class="has-line-height-reset margin-left-none margin-bottom-none margin-top-xs">
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/accessibility/guidelines" class="has-external-link-indicator" data-linktype="absolute-path">XBOX Game Accessibility Guidelines</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/accessibility/gadpeg" class="has-external-link-indicator" data-linktype="absolute-path">XBOX Gaming and Disability Player Experience Guide</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/accessibility/accessibility-workshop-toolkit" class="has-external-link-indicator" data-linktype="absolute-path">XBOX Game Accessibility Workshop Toolkit</a>
+								</div>
+							</li>
+					</ul>
+				</div>
+			</article>
+		</div>
+		<div class="column is-6-tablet is-3-desktop">
+			<article data-bi-name="card" class="card is-full-height">
+				<div class="card-content">
+					<h3 class="card-title color-text font-size-lg">XBOX Game Sustainability</h3>
+					<ul class="has-line-height-reset margin-left-none margin-bottom-none margin-top-xs">
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/sustainability/sustainability-overview" class="has-external-link-indicator" data-linktype="absolute-path">XBOX Game Sustainability and XBOX Sustainability Toolkit</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/sustainability/xbox-game-energy-efficiency-essentials" class="has-external-link-indicator" data-linktype="absolute-path">Manage XBOX Game Energy Efficiency Essentials</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/sustainability/developer-tools/developer-tool-devkit-guide" class="has-external-link-indicator" data-linktype="absolute-path">Measuring Power Consumption with XBOX Dev Kit</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/sustainability/lab-platform-baselines" class="has-external-link-indicator" data-linktype="absolute-path">Lab Measurements for Baseline Comparisons</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/sustainability/global-platform-baselines" class="has-external-link-indicator" data-linktype="absolute-path">Telemetry Measurement for Baseline Comparisons</a>
+								</div>
+							</li>
+					</ul>
+				</div>
+			</article>
+		</div>
+</div>
+	<h2 class="title is-2 is-responsive margin-top-none margin-bottom-sm">Publish</h2>
+<div class="columns is-multiline">
+		<div class="column is-6-tablet is-3-desktop">
+			<article data-bi-name="card" class="card is-full-height">
+				<div class="card-content">
+					<h3 class="card-title color-text font-size-lg">XBOX Game Publishing Guide (GPG)</h3>
+					<ul class="has-line-height-reset margin-left-none margin-bottom-none margin-top-xs">
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-overview"></span>
+									</span>
+									<a href="/en-us/gaming/game-publishing/" class="has-external-link-indicator" data-linktype="absolute-path">XBOX Game Publishing Guide (GPG)</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-tutorial"></span>
+									</span>
+									<a href="/en-us/gaming/game-publishing/publishing-processes/managed-creators/overview" class="has-external-link-indicator" data-linktype="absolute-path">Step-by-Step Overview Guide</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-get-started"></span>
+									</span>
+									<a href="/en-us/gaming/game-publishing/publishing-processes/managed-creators/publishing-processes-onboarding-new-creator" class="has-external-link-indicator" data-linktype="absolute-path">New Creator Onboarding</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-tutorial"></span>
+									</span>
+									<a href="/en-us/gaming/game-publishing/tutorial-xbox-managed/how-to-create-a-title-and-configure-game-setup" class="has-external-link-indicator" data-linktype="absolute-path">Create and Configure a Game</a>
+								</div>
+							</li>
+							<li class="is-unstyled margin-bottom-xxs font-size-sm">
+								<div class="justify-content-flex-start display-flex is-fullwidth font-size-sm has-text-wrap">
+									<span class="icon font-size-md has-text-primary margin-right-xxs" aria-hidden="true">
+										<span class="docon docon-topic-tutorial"></span>
+									</span>
+									<a href="/en-us/gaming/game-publishing/concepts/certification/certification-guide" class="has-external-link-indicator" data-linktype="absolute-path">Certification Step-by-Step Guide</a>
+								</div>
+							</li>
+					</ul>
+				</div>
+			</article>
+		</div>
+</div>
+			</div>
+		</section>
+
+		<section id="tools" data-bi-name="tools" class="padding-block-lg">
+			<div class="uhf-container anchor-headings padding-bottom-sm">
+	<h2 class="title is-2 is-responsive margin-top-none margin-bottom-sm">Products, Tools, and Services</h2>
+<div class="columns is-multiline">
+		<div class="column is-6-tablet is-4-desktop is-2-widescreen">
+			<article data-bi-name="icon-card" class="card is-full-height position-relative">
+				<div class="card-content display-flex">
+					<div class="media align-items-center">
+						<div class="media-left">
+							<div class="image image-32x32">
+								<img src="/en-us/gaming/icons/icon-gdk.svg" alt="" aria-hidden="true" data-linktype="absolute-path">
+							</div>
+						</div>
+						<div class="media-content">
+							<a id="xbox-game-development-kit-(gdk)-0" href="https://www.microsoft.com/en-us/software-download/gdk" class="card-title stretched-link has-external-link-indicator" data-linktype="external">XBOX Game Development Kit (GDK)</a>
+						</div>
+					</div>
+				</div>
+			</article>
+		</div>
+		<div class="column is-6-tablet is-4-desktop is-2-widescreen">
+			<article data-bi-name="icon-card" class="card is-full-height position-relative">
+				<div class="card-content display-flex">
+					<div class="media align-items-center">
+						<div class="media-left">
+							<div class="image image-32x32">
+								<img src="/en-us/gaming/icons/playfab.svg" alt="" aria-hidden="true" data-linktype="absolute-path">
+							</div>
+						</div>
+						<div class="media-content">
+							<a id="playfab-1" href="https://playfab.com/" class="card-title stretched-link has-external-link-indicator" data-linktype="external">PlayFab</a>
+						</div>
+					</div>
+				</div>
+			</article>
+		</div>
+		<div class="column is-6-tablet is-4-desktop is-2-widescreen">
+			<article data-bi-name="icon-card" class="card is-full-height position-relative">
+				<div class="card-content display-flex">
+					<div class="media align-items-center">
+						<div class="media-left">
+							<div class="image image-32x32">
+								<img src="/en-us/gaming/icons/azure.svg" alt="" aria-hidden="true" data-linktype="absolute-path">
+							</div>
+						</div>
+						<div class="media-content">
+							<a id="azure-partner-solutions-and-services-2" href="https://azure.microsoft.com/en-us" class="card-title stretched-link has-external-link-indicator" data-linktype="external">Azure Partner Solutions and Services</a>
+						</div>
+					</div>
+				</div>
+			</article>
+		</div>
+		<div class="column is-6-tablet is-4-desktop is-2-widescreen">
+			<article data-bi-name="icon-card" class="card is-full-height position-relative">
+				<div class="card-content display-flex">
+					<div class="media align-items-center">
+						<div class="media-left">
+							<div class="image image-32x32">
+								<img src="/en-us/gaming/icons/visual-studio.svg" alt="" aria-hidden="true" data-linktype="absolute-path">
+							</div>
+						</div>
+						<div class="media-content">
+							<a id="visual-studio-3" href="https://visualstudio.microsoft.com/" class="card-title stretched-link has-external-link-indicator" data-linktype="external">Visual Studio</a>
+						</div>
+					</div>
+				</div>
+			</article>
+		</div>
+		<div class="column is-6-tablet is-4-desktop is-2-widescreen">
+			<article data-bi-name="icon-card" class="card is-full-height position-relative">
+				<div class="card-content display-flex">
+					<div class="media align-items-center">
+						<div class="media-left">
+							<div class="image image-32x32">
+								<img src="/en-us/gaming/icons/havok.svg" alt="" aria-hidden="true" data-linktype="absolute-path">
+							</div>
+						</div>
+						<div class="media-content">
+							<a id="havok-4" href="https://www.havok.com/" class="card-title stretched-link has-external-link-indicator" data-linktype="external">Havok</a>
+						</div>
+					</div>
+				</div>
+			</article>
+		</div>
+		<div class="column is-6-tablet is-4-desktop is-2-widescreen">
+			<article data-bi-name="icon-card" class="card is-full-height position-relative">
+				<div class="card-content display-flex">
+					<div class="media align-items-center">
+						<div class="media-left">
+							<div class="image image-32x32">
+								<img src="/en-us/gaming/icons/simplygon.svg" alt="" aria-hidden="true" data-linktype="absolute-path">
+							</div>
+						</div>
+						<div class="media-content">
+							<a id="simplygon-5" href="https://www.simplygon.com/" class="card-title stretched-link has-external-link-indicator" data-linktype="external">Simplygon</a>
+						</div>
+					</div>
+				</div>
+			</article>
+		</div>
+</div>
+			</div>
+		</section>
+
+		<section id="additional-content" data-bi-name="additional-content" class="padding-block-lg">
+			<div class="uhf-container anchor-headings">
+						<h2 class="title is-2 is-responsive margin-top-none margin-bottom-sm">XBOX Developer Resources</h2>
+					<div class="columns is-multiline">
+						<div class="column is-4-tablet is-4-desktop">
+								<article data-bi-name="summary-card" class="card is-full-height">
+									<div class="card-content">
+										<h3 class="card-title color-text font-size-lg">XBOX Game Dev</h3>
+										<ul class="has-line-height-reset margin-left-none margin-bottom-none margin-top-xs">
+												<li class="is-unstyled margin-bottom-xxs font-size-sm">
+													<a href="https://developer.microsoft.com/en-us/games/" class="has-external-link-indicator" data-linktype="external">
+														XBOX Game Dev (Website)
+													</a>
+												</li>
+												<li class="is-unstyled margin-bottom-xxs font-size-sm">
+													<a href="https://developer.microsoft.com/en-US/games/publish/" class="has-external-link-indicator" data-linktype="external">
+														ID@XBOX
+													</a>
+												</li>
+												<li class="is-unstyled margin-bottom-xxs font-size-sm">
+													<a href="https://developer.microsoft.com/en-us/games/resources/xbox-publisher-guide/" class="has-external-link-indicator" data-linktype="external">
+														XBOX Console Publisher Guide (policies)
+													</a>
+												</li>
+										</ul>
+									</div>
+								</article>
+						</div>
+						<div class="column is-4-tablet is-4-desktop">
+								<article data-bi-name="summary-card" class="card is-full-height">
+									<div class="card-content">
+										<h3 class="card-title color-text font-size-lg">Community</h3>
+										<ul class="has-line-height-reset margin-left-none margin-bottom-none margin-top-xs">
+												<li class="is-unstyled margin-bottom-xxs font-size-sm">
+													<a href="https://discord.com/invite/BDVZ8yY38W" class="has-external-link-indicator" data-linktype="external">
+														XBOX Discord
+													</a>
+												</li>
+												<li class="is-unstyled margin-bottom-xxs font-size-sm">
+													<a href="https://www.youtube.com/msftgamedev" class="has-external-link-indicator" data-linktype="external">
+														XBOX YouTube
+													</a>
+												</li>
+												<li class="is-unstyled margin-bottom-xxs font-size-sm">
+													<a href="https://x.com/MSFTGameDev" class="has-external-link-indicator" data-linktype="external">
+														XBOX on X
+													</a>
+												</li>
+												<li class="is-unstyled margin-bottom-xxs font-size-sm">
+													<a href="https://bsky.app/profile/msftgamedev.bsky.social" class="has-external-link-indicator" data-linktype="external">
+														XBOX on Bluesky
+													</a>
+												</li>
+										</ul>
+									</div>
+								</article>
+						</div>
+					</div>
+			</div>
+		</section>
+</div>
+
+
+			</div>
+		
+				</main>
+				  <div class="layout-body-footer " data-bi-name="layout-footer">
+		<footer
+			id="footer"
+			data-test-id="footer"
+			data-bi-name="footer"
+			class="footer-layout padding-xs padding-sm-desktop has-default-focus border-top"
+			role="contentinfo"
+		>
+			<div class="display-flex gap-xs flex-wrap-wrap is-full-height padding-right-lg-desktop">
+				
+		<a
+			data-mscc-ic="false"
+			href="#"
+			data-bi-name="select-locale"
+			class="locale-selector-link flex-shrink-0 button button-sm button-clear external-link-indicator"
+			id=""
+			title=""
+			><span class="icon" aria-hidden="true"
+				><span class="docon docon-world"></span></span
+			><span class="local-selector-link-text">en-us</span></a
+		>
+	 <div class="ccpa-privacy-link" data-ccpa-privacy-link hidden>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://aka.ms/yourcaliforniaprivacychoices"
+			data-bi-name="your-privacy-choices"
+			class="button button-sm button-clear flex-shrink-0 external-link-indicator"
+			id=""
+			title=""
+			>
+		<svg
+			xmlns="http://www.w3.org/2000/svg"
+			viewBox="0 0 30 14"
+			xml:space="preserve"
+			height="16"
+			width="43"
+			aria-hidden="true"
+			focusable="false"
+		>
+			<path
+				d="M7.4 12.8h6.8l3.1-11.6H7.4C4.2 1.2 1.6 3.8 1.6 7s2.6 5.8 5.8 5.8z"
+				style="fill-rule:evenodd;clip-rule:evenodd;fill:#fff"
+			></path>
+			<path
+				d="M22.6 0H7.4c-3.9 0-7 3.1-7 7s3.1 7 7 7h15.2c3.9 0 7-3.1 7-7s-3.2-7-7-7zm-21 7c0-3.2 2.6-5.8 5.8-5.8h9.9l-3.1 11.6H7.4c-3.2 0-5.8-2.6-5.8-5.8z"
+				style="fill-rule:evenodd;clip-rule:evenodd;fill:#06f"
+			></path>
+			<path
+				d="M24.6 4c.2.2.2.6 0 .8L22.5 7l2.2 2.2c.2.2.2.6 0 .8-.2.2-.6.2-.8 0l-2.2-2.2-2.2 2.2c-.2.2-.6.2-.8 0-.2-.2-.2-.6 0-.8L20.8 7l-2.2-2.2c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0l2.2 2.2L23.8 4c.2-.2.6-.2.8 0z"
+				style="fill:#fff"
+			></path>
+			<path
+				d="M12.7 4.1c.2.2.3.6.1.8L8.6 9.8c-.1.1-.2.2-.3.2-.2.1-.5.1-.7-.1L5.4 7.7c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0L8 8.6l3.8-4.5c.2-.2.6-.2.9 0z"
+				style="fill:#06f"
+			></path>
+		</svg>
+	
+			<span>Your Privacy Choices</span></a
+		>
+	
+	</div>
+				<div class="flex-shrink-0">
+		<div class="dropdown has-caret-up">
+			<button
+				data-test-id="theme-selector-button"
+				class="dropdown-trigger button button-clear button-sm inner-focus theme-dropdown-trigger"
+				aria-controls="{{ themeMenuId }}"
+				aria-haspopup="true"
+				aria-expanded="false"
+				data-bi-name="theme"
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-sun"></span></span>
+				<span>Theme</span>
+				<span class="icon expanded-indicator" aria-hidden="true">
+					<span class="docon docon-chevron-down-light"></span>
+				</span>
+			</button>
+			<div class="dropdown-menu" id="{{ themeMenuId }}" role="menu">
+				<ul class="theme-selector padding-xxs" data-test-id="theme-dropdown-menu" role="none">
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="light"
+							tabindex="-1"
+						>
+							<span class="theme-light margin-right-xxs">
+								<span
+									class="theme-selector-icon border display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> Light </span>
+						</button>
+					</li>
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="dark"
+							tabindex="-1"
+						>
+							<span class="theme-dark margin-right-xxs">
+								<span
+									class="border theme-selector-icon display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> Dark </span>
+						</button>
+					</li>
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="high-contrast"
+							tabindex="-1"
+						>
+							<span class="theme-high-contrast margin-right-xxs">
+								<span
+									class="border theme-selector-icon display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> High contrast </span>
+						</button>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+			</div>
+			<ul class="links" data-bi-name="footerlinks">
+				<li class="manage-cookies-holder" hidden=""></li>
+				<li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/principles-for-ai-generated-content"
+			data-bi-name="aiDisclaimer"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>AI Disclaimer</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/previous-versions/"
+			data-bi-name="archivelink"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Previous Versions</a
+		>
+	
+	</li> <li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog"
+			data-bi-name="bloglink"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Blog</a
+		>
+	
+	</li> <li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/contribute"
+			data-bi-name="contributorGuide"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Contribute</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://go.microsoft.com/fwlink/?LinkId=521839"
+			data-bi-name="privacy"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Privacy</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://go.microsoft.com/fwlink/?linkid=2259814"
+			data-bi-name="consumer-health-privacy"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Consumer Health Privacy</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/legal/termsofuse"
+			data-bi-name="termsofuse"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Terms of Use</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://www.microsoft.com/legal/intellectualproperty/Trademarks/"
+			data-bi-name="trademarks"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Trademarks</a
+		>
+	
+	</li>
+				<li>&copy; Microsoft 2026</li>
+			</ul>
+		</footer>
+	</footer>
+			</body>
+		</html>

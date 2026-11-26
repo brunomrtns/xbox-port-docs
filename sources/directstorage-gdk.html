@@ -1,0 +1,2139 @@
+ <!DOCTYPE html>
+		<html
+			class="layout layout-holy-grail   show-table-of-contents conceptual show-breadcrumb default-focus"
+			lang="en-us"
+			dir="ltr"
+			data-authenticated="false"
+			data-auth-status-determined="false"
+			data-target="docs"
+			x-ms-format-detection="none"
+		>
+			
+		<head>
+			<title>DirectStorage Overview - Microsoft Game Development Kit | Microsoft Learn</title>
+			<meta charset="utf-8" />
+			<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+			<meta name="color-scheme" content="light dark" />
+
+			<meta name="description" content="Provides an overview of DirectStorage in the Microsoft Game Development Kit (GDK)." />
+			<link rel="canonical" href="https://learn.microsoft.com/en-us/gaming/gdk/docs/features/console/storage/directstorage/directstorage-overview?view=gdk-2610" /> 
+
+			<!-- Non-customizable open graph and sharing-related metadata -->
+			<meta name="twitter:card" content="summary_large_image" />
+			<meta name="twitter:site" content="@MicrosoftLearn" />
+			<meta property="og:type" content="website" />
+			<meta property="og:image:alt" content="Microsoft Learn" />
+			<meta property="og:image" content="https://learn.microsoft.com/en-us/media/open-graph-image.png" />
+			<!-- Page specific open graph and sharing-related metadata -->
+			<meta property="og:title" content="DirectStorage Overview - Microsoft Game Development Kit" />
+			<meta property="og:url" content="https://learn.microsoft.com/en-us/gaming/gdk/docs/features/console/storage/directstorage/directstorage-overview?view=gdk-2610" />
+			<meta property="og:description" content="Provides an overview of DirectStorage in the Microsoft Game Development Kit (GDK)." />
+			<meta name="platform_id" content="716777d0-0a0a-493e-977f-7b695f940554" /> <meta name="scope" content="Microsoft Game Development Kit,Microsoft Game Development Kit NDA,PlayFab,Game Publishing Guide,Gaming" />
+			<meta name="locale" content="en-us" />
+			 
+			<meta name="uhfHeaderId" content="MSDocsHeader-Gaming" />
+
+			<meta name="page_type" content="conceptual" />
+
+			<!--page specific meta tags-->
+			
+
+			<!-- custom meta tags -->
+			
+		<meta name="breadcrumb_path" content="/gaming/gdk/breadcrumb/toc.json" />
+	
+		<meta name="feedback_system" content="Standard" />
+	
+		<meta name="authorize_path" content="~/authorize.md" />
+	
+		<meta name="ms.localizationpriority" content="medium" />
+	
+		<meta name="ms.service" content="microsoft-game-development-kit" />
+	
+		<meta name="ms.author" content="mikester" />
+	
+		<meta name="author" content="M-Stahl" />
+	
+		<meta name="monikerRange" content="&gt;=gdk-2510" />
+	
+		<meta name="permissioned-type" content="public" />
+	
+		<meta name="kindex" content="DirectStorage Overview" />
+	
+		<meta name="ms.topic" content="article" />
+	
+		<meta name="edited" content="2022-07-07T00:00:00Z" />
+	
+		<meta name="ms.date" content="2026-11-13T00:00:00Z" />
+	
+		<meta name="document_id" content="a26b2bca-f841-7867-347c-6e4187981c68" />
+	
+		<meta name="document_version_independent_id" content="a26b2bca-f841-7867-347c-6e4187981c68" />
+	
+		<meta name="updated_at" content="2026-11-14T02:18:00Z" />
+	
+		<meta name="original_content_git_url" content="https://github.com/MicrosoftDocs/gdk-docs-pr/blob/live/gdk-docs/docs/features/console/storage/directstorage/directstorage-overview.md" />
+	
+		<meta name="gitcommit" content="https://github.com/MicrosoftDocs/gdk-docs-pr/blob/c123356c0d0f7a0014f0333de19353bdb54b3ff3/gdk-docs/docs/features/console/storage/directstorage/directstorage-overview.md" />
+	
+		<meta name="git_commit_id" content="c123356c0d0f7a0014f0333de19353bdb54b3ff3" />
+	
+		<meta name="monikers" content="gdk-2510" />
+	
+		<meta name="monikers" content="gdk-2604" />
+	
+		<meta name="monikers" content="gdk-2610" />
+	
+		<meta name="default_moniker" content="gdk-2610" />
+	
+		<meta name="site_name" content="Docs" />
+	
+		<meta name="depot_name" content="MSDN.gdk-docs" />
+	
+		<meta name="schema" content="Conceptual" />
+	
+		<meta name="toc_rel" content="../../toc.json" />
+	
+		<meta name="pdf_url_template" content="https://learn.microsoft.com/pdfstore/en-us/MSDN.gdk-docs/{branchName}{pdfName}" />
+	
+		<meta name="feedback_product_url" content="" />
+	
+		<meta name="feedback_help_link_type" content="" />
+	
+		<meta name="feedback_help_link_url" content="" />
+	
+		<meta name="word_count" content="5027" />
+	
+		<meta name="is_permissioned" content="true" />
+	
+		<meta name="config_moniker_range" content="gdk-2510||gdk-2604||gdk-2610" />
+	
+		<meta name="asset_id" content="docs/features/console/storage/directstorage/directstorage-overview" />
+	
+		<meta name="moniker_range_name" content="12a8896b4b48bd9776642e9dfb4274b5" />
+	
+		<meta name="item_type" content="Content" />
+	
+		<meta name="source_path" content="gdk-docs/docs/features/console/storage/directstorage/directstorage-overview.md" />
+	
+		<meta name="previous_tlsh_hash" content="1F2846E2D70CC630FF800E16593EED6154F0E41DBA70AE8010663A93B5953E670758B5FBA267639C33B98652029B7F5E63E1C738E17C7375126450AFC2AC754E8B287FB9EA" />
+	
+		<meta name="permissioned-groups" content="Xbox-GameDev\Dev-Game-Platform-GDK_SW" />
+	
+		<meta name="github_feedback_content_git_url" content="https://github.com/MicrosoftDocs/gdk-docs-pr/blob/live/gdk-docs/docs/features/console/storage/directstorage/directstorage-overview.md" />
+	
+		<meta name="markdown_url" content="https://learn.microsoft.com/en-us/gaming/gdk/docs/features/console/storage/directstorage/directstorage-overview?view=gdk-2610&amp;accept=text/markdown" />
+	 
+		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/caec7b7f-4941-4578-b79f-c63b1c1f5af4" data-source="generated" />
+	
+		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/6e8c757d-a611-4935-9c76-d4335284e23f" data-source="generated" />
+	
+		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/754dea88-f800-4835-b6b5-280cb5d81e88" data-source="generated" />
+	
+		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/aac82187-ba9c-4b0a-b894-11521e343d92" data-source="generated" />
+	
+
+			<!-- Apply persisted/system theme before first paint to prevent wrong-theme flash when scripts are deferred. -->
+			<script id="theme-preference">
+				(function () {
+			try {
+				var stored = localStorage.getItem('theme');
+				var theme = /^(light|dark|high-contrast)$/.test(stored)
+					? stored
+					: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+				document.documentElement.classList.add('theme-' + theme);
+			} catch (e) {}
+		})();;
+			</script>
+
+			<script id="atlas-layout-preferences">
+				(function () {
+			try {
+				var state = JSON.parse(localStorage.getItem('atlas-layout-preferences') || '{}');
+				var view = state["docs-layout-persistence"] || {};
+				var excludesKey = "";
+				var blocked = {};
+				if (excludesKey) {
+					var exclusions = JSON.parse(localStorage.getItem('atlas-layout-exclusions') || '{}');
+					if (Object.prototype.hasOwnProperty.call(exclusions, excludesKey)) {
+						var scoped = exclusions[excludesKey];
+						if (scoped) {
+							if (typeof scoped === 'object') blocked = scoped;
+						}
+					}
+				}
+				var html = document.documentElement;
+				for (var c in view) {
+					if (Object.prototype.hasOwnProperty.call(blocked, c)) continue;
+					if (view[c]) html.classList.add(c);
+					else html.classList.remove(c);
+				}
+			} catch (e) {}
+		})();;
+			</script>
+
+			<!-- assets and js globals -->
+			
+			<link rel="stylesheet" href="/static/assets/0.4.03603.8379-b7d5d6ac/styles/site.css" />
+			
+			<script src="https://wcpstatic.microsoft.com/mscc/lib/v2/wcp-consent.js"></script>
+			<!-- Keep this URL in sync with oneDSScriptSelector in instrumentation/one-ds.ts. -->
+			<script async src="https://js.monitor.azure.com/scripts/c/ms.jsll-4.min.js"></script>
+			
+
+			<!-- msdocs global object -->
+			<script id="msdocs-script">
+		var msDocs = {
+  "environment": {
+    "accessLevel": "online",
+    "azurePortalHostname": "portal.azure.com",
+    "reviewFeatures": false,
+    "supportLevel": "production",
+    "systemContent": true,
+    "siteName": "learn",
+    "legacyHosting": false
+  },
+  "data": {
+    "contentLocale": "en-us",
+    "contentDir": "ltr",
+    "userLocale": "en-us",
+    "userDir": "ltr",
+    "pageTemplate": "Conceptual",
+    "layoutStateStorageKey": "docs-layout-persistence",
+    "brand": "",
+    "context": {},
+    "standardFeedback": true,
+    "showFeedbackReport": false,
+    "feedbackHelpLinkType": "",
+    "feedbackHelpLinkUrl": "",
+    "feedbackSystem": "Standard",
+    "feedbackGitHubRepo": "",
+    "feedbackProductUrl": "",
+    "extendBreadcrumb": false,
+    "isEditDisplayable": false,
+    "isPrivateUnauthorized": false,
+    "hideViewSource": false,
+    "isPermissioned": true,
+    "hasRecommendations": true,
+    "permissionedType": "public"
+  },
+  "functions": {}
+};;
+	</script>
+
+			<!-- base scripts, msdocs global should be before this -->
+			<script
+				src="/static/assets/0.4.03603.8379-b7d5d6ac/scripts/en-us/index-docs.js"
+				async
+			></script>
+			
+
+			<!-- json-ld -->
+			
+		</head>
+	
+			<body
+				id="body"
+				data-bi-name="body"
+				class="layout-body "
+				lang="en-us"
+				dir="ltr"
+			>
+				<header class="layout-body-header background-color-body-medium">
+		<div class="header-holder has-default-focus">
+			
+		<a
+			href="#main"
+			
+			style="z-index: 1070"
+			class="outline-color-text visually-hidden-until-focused position-fixed inner-focus focus-visible top-0 left-0 right-0 padding-xs text-align-center background-color-body"
+			
+		>
+			Skip to main content
+		</a>
+	
+		<a
+			href="#"
+			data-skip-to-ask-learn
+			style="z-index: 1070"
+			class="outline-color-text visually-hidden-until-focused position-fixed inner-focus focus-visible top-0 left-0 right-0 padding-xs text-align-center background-color-body"
+			hidden
+		>
+			Skip to Ask Learn chat experience
+		</a>
+	
+
+			<div hidden id="cookie-consent-holder" data-test-id="cookie-consent-container"></div>
+			<!-- Unsupported browser warning -->
+			<div
+				id="unsupported-browser"
+				style="background-color: white; color: black; padding: 16px; border-bottom: 1px solid grey;"
+				hidden
+			>
+				<div style="max-width: 800px; margin: 0 auto;">
+					<p style="font-size: 24px">This browser is no longer supported.</p>
+					<p style="font-size: 16px; margin-top: 16px;">
+						Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support.
+					</p>
+					<div style="margin-top: 12px;">
+						<a
+							href="https://go.microsoft.com/fwlink/p/?LinkID=2092881 "
+							style="background-color: #0078d4; border: 1px solid #0078d4; color: white; padding: 6px 12px; border-radius: 2px; display: inline-block;"
+						>
+							Download Microsoft Edge
+						</a>
+						<a
+							href="https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge"
+							style="background-color: white; padding: 6px 12px; border: 1px solid #505050; color: #171717; border-radius: 2px; display: inline-block;"
+						>
+							More info about Internet Explorer and Microsoft Edge
+						</a>
+					</div>
+				</div>
+			</div>
+			<!-- site header -->
+			<div
+				id="ms--site-header"
+				data-test-id="site-header-wrapper"
+				itemscope="itemscope"
+				itemtype="http://schema.org/Organization"
+			>
+				<div
+					id="ms--mobile-nav"
+					class="site-header display-none-tablet padding-inline-none gap-none"
+					data-bi-name="mobile-header"
+					data-test-id="mobile-header"
+				></div>
+				<div
+					id="ms--primary-nav"
+					class="site-header display-none display-flex-tablet"
+					data-bi-name="L1-header"
+					data-test-id="primary-header"
+				></div>
+				<div
+					id="ms--secondary-nav"
+					class="site-header display-none display-flex-tablet"
+					data-bi-name="L2-header"
+					data-test-id="secondary-header"
+					
+				></div>
+			</div>
+			
+		<!-- banner -->
+		<div data-banner>
+			<div id="disclaimer-holder"></div>
+			
+		</div>
+		<!-- banner end -->
+	
+		</div>
+	</header>
+				 <section
+					id="layout-body-menu"
+					class="layout-body-menu border-right display-flex background-color-body-medium"
+					data-bi-name="menu"
+			  >
+					
+		<div
+			id="left-container"
+			class="left-container display-none padding-none display-block-tablet width-full display-none-until-layout-restored"
+			data-toc-container="true"
+		>
+			<div
+				id="ms--toc-content"
+				class="padding-left-sm padding-right-none padding-bottom-sm height-full"
+			>
+				<nav
+					id="affixed-left-container"
+					class="margin-top-xxs-tablet position-sticky display-flex flex-direction-column width-full"
+					aria-label="Primary"
+					data-bi-name="left-toc"
+					role="navigation"
+				>
+					<div
+						id="ms--collapsible-toc-header"
+						class="display-flex flex-direction-row-reverse justify-content-center align-items-center margin-bottom-xxs margin-right-xxs"
+					>
+						<button
+							type="button"
+							class="button button-clear button-sm inner-focus"
+							data-collapsible-toc-toggle
+							aria-expanded="true"
+							hidden
+							aria-controls="ms--toc-content"
+							aria-label="Table of contents"
+						>
+							<span class="icon icon-mirrored-rtl" aria-hidden="true">
+								<span
+									class="docon docon-panel-left-contract display-none-layout-menu-collapsed"
+								></span>
+								<span
+									class="docon docon-panel-left-expand display-none display-inline-layout-menu-collapsed"
+								></span>
+							</span>
+						</button>
+						<div
+							id="ms--collapsible-toc-moniker-slot"
+							class="flex-grow-1 display-none-layout-menu-collapsed"
+						></div>
+					</div>
+				</nav>
+			</div>
+		</div>
+	
+			  </section>
+
+				<main
+					id="main"
+					role="main"
+					class="layout-body-main "
+					data-bi-name="content"
+					lang="en-us"
+					dir="ltr"
+				>
+					
+			<div
+		id="ms--content-header"
+		class="content-header default-focus border-bottom-none"
+		data-bi-name="content-header"
+	>
+		<div class="content-header-controls margin-xxs margin-inline-sm-tablet">
+			<button
+				type="button"
+				class="contents-button button button-sm margin-right-xxs"
+				data-bi-name="contents-expand"
+				aria-haspopup="true"
+				data-contents-button
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-menu"></span></span>
+				<span class="contents-expand-title"> Table of contents </span>
+			</button>
+			<button
+				type="button"
+				class="ap-collapse-behavior ap-expanded button button-sm"
+				data-bi-name="ap-collapse"
+				aria-controls="action-panel"
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-exit-mode"></span></span>
+				<span>Exit editor mode</span>
+			</button>
+		</div>
+	</div> 
+		<div
+			id="action-panel"
+			role="region"
+			aria-label="Action Panel"
+			class="action-panel"
+			tabindex="-1"
+		></div>
+	
+			<div
+				data-main-column
+				class="reading-width margin-inline-auto layout-padding padding-top-none padding-top-sm-tablet padding-bottom-sm"
+			>
+				<div>
+					
+		<div id="article-header" class="background-color-body margin-bottom-xs display-none-print">
+			<div class="display-flex align-items-center justify-content-space-between">
+				
+		<details
+			id="article-header-breadcrumbs-overflow-popover"
+			class="popover popover-left"
+			data-for="article-header-breadcrumbs"
+		>
+			<summary
+				class="button button-clear button-primary button-sm inner-focus"
+				aria-label="All breadcrumbs"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-more"></span>
+				</span>
+			</summary>
+			<div id="article-header-breadcrumbs-overflow" class="popover-content"></div>
+		</details>
+
+		<bread-crumbs
+			id="article-header-breadcrumbs"
+			role="group"
+			aria-label="Breadcrumbs"
+			data-test-id="article-header-breadcrumbs"
+			class="overflow-hidden flex-grow-1 margin-right-sm margin-right-md-tablet margin-right-lg-desktop margin-left-negative-xxs padding-left-xxs"
+		></bread-crumbs>
+	 
+		<div
+			id="article-header-page-actions"
+			class="opacity-none margin-left-auto display-flex flex-wrap-no-wrap align-items-stretch"
+		>
+			
+		<button
+			class="button button-sm border-none inner-focus display-none-tablet flex-shrink-0 "
+			data-bi-name="ask-learn-assistant-entry"
+			data-test-id="ask-learn-assistant-modal-entry-mobile"
+			data-ask-learn-modal-entry
+			
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-none display-inline-flex-tablet display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn "
+			data-bi-name="ask-learn-assistant-entry"
+			
+			data-test-id="ask-learn-assistant-modal-entry-tablet"
+			data-ask-learn-modal-entry
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn "
+			data-bi-name="ask-learn-assistant-entry"
+			
+			data-test-id="ask-learn-assistant-flyout-entry"
+			data-ask-learn-flyout-entry
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	 
+
+			<details class="popover popover-right" id="article-header-page-actions-overflow">
+				<summary
+					class="justify-content-flex-start button button-clear button-sm button-primary inner-focus"
+					aria-label="More actions"
+					aria-expanded="false"
+					title="More actions"
+				>
+					<span class="icon" aria-hidden="true">
+						<span class="docon docon-more-vertical"></span>
+					</span>
+				</summary>
+				<div class="popover-content">
+					
+		<button
+			type="button"
+			id="ms--focus-mode-button"
+			data-focus-mode
+			data-bi-name="focus-mode-entry"
+			data-page-action-item="overflow-all"
+			data-popover-close
+			class="button button-clear button-sm button-block justify-content-flex-start text-align-left inner-focus display-none display-inline-flex-tablet"
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-glasses"></span>
+			</span>
+			<span>Reading mode</span>
+		</button>
+	 
+		<button
+			data-page-action-item="overflow-mobile"
+			type="button"
+			class="display-block-layout-menu-collapsed button-block button-sm inner-focus button button-clear display-none-tablet justify-content-flex-start text-align-left"
+			data-bi-name="contents-expand"
+			data-contents-button
+			data-popover-close
+		>
+			<span class="icon" aria-hidden="true"
+				><span class="docon docon-editor-list-bullet"></span
+			></span>
+			<span class="contents-expand-title">Table of contents</span>
+		</button>
+	 
+		<a
+			id="lang-link-overflow"
+			class="button-sm inner-focus button button-clear button-block justify-content-flex-start text-align-left"
+			data-bi-name="language-toggle"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-read-in-link
+			href="#"
+			hidden
+		>
+			<span class="icon" aria-hidden="true" data-read-in-link-icon>
+				<span class="docon docon-locale-globe"></span>
+			</span>
+			<span data-read-in-link-text>Read in English</span>
+		</a>
+	
+					
+		<button
+			type="button"
+			class="collection button button-clear button-sm button-block justify-content-flex-start text-align-left inner-focus"
+			data-list-type="collection"
+			data-bi-name="collection"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-popover-close
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-circle-addition"></span>
+			</span>
+			<span class="collection-status">Add</span>
+		</button>
+	 
+		<button
+			type="button"
+			class="collection button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+			data-list-type="plan"
+			data-bi-name="plan"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-popover-close
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-circle-addition"></span>
+			</span>
+			<span class="plan-status">Add to Plans</span>
+		</button>
+	 
+					
+		<a
+			data-contenteditbtn
+			class="button button-clear button-block button-sm inner-focus justify-content-flex-start text-align-left text-decoration-none"
+			data-bi-name="edit"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			hidden
+			href=""
+			data-original_content_git_url="https://github.com/MicrosoftDocs/gdk-docs-pr/blob/live/gdk-docs/docs/features/console/storage/directstorage/directstorage-overview.md"
+			data-original_content_git_url_template="{repo}/blob/{branch}/gdk-docs/docs/features/console/storage/directstorage/directstorage-overview.md"
+			data-pr_repo=""
+			data-pr_branch=""
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-edit-outline"></span>
+			</span>
+			<span>Edit</span>
+		</a>
+	  
+		<hr class="margin-block-xxs" />
+		
+				<button
+					class="button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+					type="button"
+					data-bi-name="copy-markdown"
+					data-page-action-item="overflow-all"
+					data-copy-markdown
+					data-copy-state="idle"
+					data-check-hidden="true"
+				>
+					<span class="icon color-primary" aria-hidden="true">
+						<span data-show-when="idle" class="docon docon-code-lang"></span>
+						<span data-show-when="loading" class="loader" hidden></span>
+						<span data-show-when="success" class="docon docon-check-mark" hidden></span>
+					</span>
+					<span>Copy Markdown</span>
+				</button>
+		   
+				<button
+					class="button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+					type="button"
+					data-bi-name="print"
+					data-page-action-item="overflow-all"
+					data-popover-close
+					data-print-page
+					data-check-hidden="true"
+				>
+					<span class="icon color-primary" aria-hidden="true">
+						<span class="docon docon-print"></span>
+					</span>
+					<span>Print</span>
+				</button>
+		  
+	
+				</div>
+			</details>
+		</div>
+	
+			</div>
+		</div>
+	  
+		<!-- privateUnauthorizedTemplate is hidden by default -->
+		<div unauthorized-private-section data-bi-name="permission-content-unauthorized-private" hidden>
+			<hr class="hr margin-top-xs margin-bottom-sm" />
+			<div class="notification notification-info">
+				<div class="notification-content">
+					<p class="margin-top-none notification-title">
+						<span class="icon" aria-hidden="true"
+							><span class="docon docon-exclamation-circle-solid"></span
+						></span>
+						<span>Note</span>
+					</p>
+					<p class="margin-top-none authentication-determined not-authenticated">
+						Access to this page requires authorization. You can try <a class="docs-sign-in" href="#" data-bi-name="permission-content-sign-in">signing in</a> or <a  class="docs-change-directory" data-bi-name="permisson-content-change-directory">changing directories</a>.
+					</p>
+					<p class="margin-top-none authentication-determined authenticated">
+						Access to this page requires authorization. You can try <a class="docs-change-directory" data-bi-name="permisson-content-change-directory">changing directories</a>.
+					</p>
+				</div>
+			</div>
+		</div>
+	
+					<div class="content"><h1 id="directstorage-overview">DirectStorage Overview</h1></div>
+					
+		<div
+			id="article-metadata"
+			data-bi-name="article-metadata"
+			data-test-id="article-metadata"
+			class="page-metadata-container display-flex gap-xxs justify-content-space-between align-items-center flex-wrap-wrap"
+		>
+			 
+				<div
+					id="user-feedback"
+					class="margin-block-xxs display-none display-none-print"
+					hidden
+					data-hide-on-archived
+				>
+					
+		<button
+			id="user-feedback-button"
+			data-test-id="conceptual-feedback-button"
+			class="button button-sm button-clear button-primary display-none"
+			type="button"
+			data-bi-name="user-feedback-button"
+			data-user-feedback-button
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-like"></span>
+			</span>
+			<span>Feedback</span>
+		</button>
+	
+				</div>
+		  
+		</div>
+	 
+		<div data-id="ai-summary" class="display-none-print">
+			<div id="ms--ai-summary-cta" class="margin-top-xs display-flex align-items-center">
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-sparkle-fill gradient-text-vivid"></span>
+				</span>
+				<button
+					id="ms--ai-summary"
+					type="button"
+					class="tag tag-sm tag-suggestion margin-left-xxs"
+					data-test-id="ai-summary-cta"
+					data-bi-name="ai-summary-cta"
+					data-an="ai-summary"
+				>
+					<span class="ai-summary-cta-text">
+						Summarize this article for me
+					</span>
+				</button>
+			</div>
+			<!-- Slot where the client will render the summary card after the user clicks the CTA -->
+			<div id="ms--ai-summary-header" class="margin-top-xs"></div>
+		</div>
+	 
+		<nav
+			id="center-doc-outline"
+			class="doc-outline display-none-desktop display-none-print margin-bottom-sm"
+			data-bi-name="intopic toc"
+			aria-label="In this article"
+		>
+			<h2 id="ms--in-this-article" class="title is-6 margin-block-xs">
+				In this article
+			</h2>
+		</nav>
+	 <div class="content"><h2 id="introduction">Introduction</h2>
+<p>This article provides an overview of the DirectStorage APIs for
+XBOX Series X|S consoles only. Please see
+<a href="https://aka.ms/directstorage" data-linktype="external">DirectStorage on Desktop</a> for DirectStorage on Desktop details.</p>
+<p>The latest NVMe storage devices connected by using a PCIe bus can achieve very
+high levels of throughput and IOPS (I/O requests per second). The overhead of
+Win32 APIs means that even though the available storage bandwidth can be
+utilized, taking advantage of it might result in an unacceptably high CPU
+utilization. This is especially true when the workload consists of a large
+number of small requests.</p>
+<p>The DirectStorage APIs are designed to remove most of the operating system's
+overhead by closely interacting with the underlying NVMe hardware. This allows
+for achieving a higher bandwidth with lower CPU usage. The goal is to enable
+handling of up to 50,000 requests per second while using at most 10% of a
+single CPU core.</p>
+<h3 id="existing-issues">Existing issues</h3>
+<p>Game content is getting larger and larger as the need for higher resolution
+assets increase with each console generation. The existing XBOX One hardware
+and software has several limitations that are hampering developers in their
+ability to get data from the hard drive to memory for this next-generation
+content.</p>
+<ul>
+<li><p>High CPU usage</p>
+<ul>
+<li>The existing Win32 APIs could require an entire CPU core in overhead.</li>
+<li>This is based on the number of requests from the title.</li>
+</ul>
+</li>
+<li><p>Insufficient maximum bandwidth from the disk</p>
+<ul>
+<li>The <a href="../../../../gdk-dev/console-dev/overviews/file-system/maximizing_file_performance_win32_scarlett?view=gdk-2610" data-permissioned-type="private" data-linktype="relative-path" class="private-link-indicator">Maximizing File Performance on XBOX Series X|S (NDA topic)<span class="visually-hidden">Authorization required</span></a> and <a href="../../../../gdk-dev/console-dev/overviews/file-system/maximizing_file_performance_win32_xbox_one?view=gdk-2610" data-permissioned-type="private" data-linktype="relative-path" class="private-link-indicator">Maximizing File Performance on XBOX One (NDA topic)<span class="visually-hidden">Authorization required</span></a> white paper covers this in detail.</li>
+</ul>
+</li>
+<li><p>Inability to prioritize disk requests</p>
+<ul>
+<li>Without the ability to prioritize title requests, it can be hard to create a
+responsive streaming system.</li>
+</ul>
+</li>
+<li><p>Inability to cancel disk requests</p>
+<ul>
+<li>Without the ability to cancel requests, it can be hard to create a
+speculative read system.</li>
+</ul>
+</li>
+<li><p>No hardware accelerated decompression</p>
+<ul>
+<li>Without hardware accelerated decompression, it can take a lot of CPU
+resources to perform the decompression in software.</li>
+</ul>
+</li>
+</ul>
+<p>The DirectStorage API set directly addresses each of these issues. The overall
+effect is drastically increased performance from the XBOX file system.</p>
+<h3 id="cpu-usage">CPU usage</h3>
+<p>The main design goal for DirectStorage is to allow a title to sustain 50K IOPS
+and only use between 5% and 10% of a single CPU core. This allows
+the title to achieve maximum bandwidth from the NVMe storage subsystem, while at
+the same time allowing the CPU to be used for other title requirements.</p>
+<p>DirectStorage also adds support for hardware decompression. Each read request
+can be routed directly from the NVMe drive to the built-in hardware
+decompression block. This eliminates the need for a title to spend CPU resources
+on decompression.</p>
+<h3 id="queued-pipeline-model">Queued pipeline model</h3>
+<p>DirectStorage uses a batch method, where multiple requests are added to a queue.
+At a later point in time, the queue is flushed to the next pipeline stage. This
+immediately reduces the overall CPU cost for a transition between pipeline
+stages. Under the existing Win32 API set, there's a transition for each request.
+The DirectStorage queues utilize lock-free algorithms to minimize contention.
+The title is given control over when each queue is flushed.</p>
+<p>In many cases with the Win32 APIs, the data from the disk might need to be copied
+to another buffer. In some cases, the data might need to be copied more than once.
+DirectStorage removes this issue by mapping the title-provided destination
+buffer directly into each pipeline layer. The hardware will write directly into
+the buffer that's provided by the title.</p>
+<p>Those changes contribute to significant reductions of the CPU overhead.</p>
+<h3 id="decompression">Decompression</h3>
+<p>The ability for the hardware to decompress data has been increased. It can now
+handle a wider variety of formats and at a higher speed than the NVMe subsystem
+can provide data. Moreover, DirectStorage supports in-place decompression, which
+removes the need to manage separate buffers for compressed and decompressed
+data.</p>
+<p>The hardware supports <code>BCPACK</code>, <code>DEFLATE</code>, and provides the ability to swizzle the
+final contents. These formats aren't mutually exclusive. It's possible to have
+all three applied to data. This gives the title the ability to choose which
+method gives it the best compression ratio and performance. Different assets
+can use different compression and swizzle settings.</p>
+<h3 id="queue-depth">Queue depth</h3>
+<p>The previous recommendation was to only maintain 12–16 asynchronous
+requests in flight at a time on a rotational drive. Going any larger had no benefit on performance, and
+going smaller would significantly hurt performance. This led to titles
+performing extra work to balance their outstanding read requests to stay within
+the recommended target.</p>
+<p>With the DirectStorage goal to allow a title to achieve 50,000 IOPS, our
+recommendation has changed. The title no longer needs to try and balance between
+outstanding work and queue depth. The title should submit all its outstanding
+requests. There's no benefit to holding some requests back. In many cases,
+holding requests back could hurt performance as the hardware is stalled, waiting
+for new requests.</p>
+<p>The operating system is still required to break larger read requests into
+several smaller requests in some cases (for example, handling disk fragmentation).
+However, this was considered in the DirectStorage architecture. The 50,000 IOPS
+design goal is based on the title count of IO operations and not the final
+requests going to the hardware.</p>
+<h3 id="notification">Notification</h3>
+<p>In the Win32 architecture, a significant amount of overhead is spent on
+notifications of read completion. The title can either poll an <em>OVERLAPPED</em> structure,
+wait for an associated Event handle, or to perform a synchronous
+blocking read. Overall, this increases the resource demands of each read
+request.</p>
+<p>DirectStorage keeps the two asynchronous concepts of notifications while also
+adding a third method. There's no support for synchronous blocking reads in
+DirectStorage—it's possible for a title to implement its own system. However,
+this isn't recommended.</p>
+<p>The first asynchronous method is implemented through a status block that's set
+when the associated requests are completed. The title can poll the block as
+needed to determine when the reads are complete. This is similar to the Win32 method of
+polling an <em>OVERLAPPED</em> structure for completion.</p>
+<p>The second asynchronous method is using a Windows <code>Event</code> object to signal completion.
+This is similar to using an <em>OVERLAPPED</em> structure with a corresponding <code>Event</code> object.
+The title can use <a href="/en-us/windows/win32/api/synchapi/nf-synchapi-waitforsingleobject" data-linktype="absolute-path">WaitForSingleObject</a>
+method to cause the calling thread to suspend until the read operations are complete.</p>
+<p>The third asynchronous method is implemented by using an <a href="/en-us/windows/win32/api/d3d12/nn-d3d12-id3d12fence" data-linktype="absolute-path">ID3D12Fence</a>. The title
+can either suspend waiting for the fence or can poll the fence if needed.
+There's also the benefit that the GPU can use the fence for direct notification
+of completed requests.</p>
+<p>The DirectStorage notification system isn't bound to a single read request. It's
+an entry placed within the queue, which is signaled when all the preceding read
+requests have finished. This gives the title control over how much granularity
+it needs for notification. Notification is always signaled in queue order.
+The queue can be considered a FIFO (first in, first out) queue. The title only
+needs to query the last relevant notification. All previously enqueued requests
+are guaranteed to have completed.</p>
+<h3 id="memory-to-memory-decompression">Memory-to-memory decompression</h3>
+<p>DirectStorage provides a queue type to invoke the decompression hardware with
+the decompression source being memory instead of a disk file. This allows the
+decompression hardware to be utilized if the compressed asset isn't sourced
+from a file or was previously sourced and kept into memory as a cache. A
+memory-sourced queue only accepts memory-sourced requests, and a file-sourced
+queue only accepts file-sourced requests.</p>
+<p>If no decompression options are specified in a memory-sourced request, the
+decompression hardware can also act as a DMA copy engine.</p>
+<p>While DirectStorage guarantees the completion notifications are in order,
+DirectStorage provides no guarantee on when the requests start to be processed.
+As a result, there must be no data dependencies between pending requests. That
+is, request A's destination can't be used as request B's source, unless request
+B is enqueued after request A's completion.</p>
+<p>Memory-sourced queues must be created with real-time priority. Additionally,
+memory-sourced real-time requests are always processed by the decompression
+hardware before disk-sourced requests that require decompression.
+If disk-sourced queues don't have any decompression requests, the two
+queue types are processed completely in parallel without affecting the other type.</p>
+<h3 id="priority">Priority</h3>
+<p>DirectStorage allows each queue to be assigned a priority level. Each entry in
+the queue inherits the queue's priority. Four different priority levels are
+provided: real-time, high, normal, and low. Requests are processed in a weighted round-
+robin manner. For example, process X requests at high priority before processing
+one request at normal priority. Process Y requests at normal priority before
+processing one request at low priority.</p>
+<p>Priority weighting is counted against each request's size. The default weighting
+between each priority is roughly 10x. This means for each 1 KB of low priority
+request, 10 KB of medium priority request and 100 KB of high priority request
+would have been processed.</p>
+<p>Existing Win32 read requests are routed through the same priority system. All
+Win32 requests are considered normal priority.</p>
+<p>Memory-sourced queues must be created with real-time priority.</p>
+<h3 id="cancellation">Cancellation</h3>
+<p>Each DirectStorage read request has a title-provided 64-bit mask associated with
+it. This is to support the cancellation of pending read requests. The title can
+cancel requests that match a specific set of flags within the mask.</p>
+<p>Even with support for cancellation, it's still possible for a read request to be
+processed by the hardware. The title cancellation request is a best-effort
+attempt. If the request is already being actively processed by the hardware, it
+can't be canceled.</p>
+<p>Because the cancellation request is a best effort, the title must wait until
+it's been notified that the read request has finished processing. The title
+can't release any resources needed until a later notification in the queue is
+received. However, during this time, new requests that match flags that were
+used in a previous cancellation request can be enqueued and won't be canceled.</p>
+<p>When a canceled request completes, it's considered a <strong>success</strong>, even if it
+was canceled and didn't produce the complete result. In other words, if
+cancellation is attempted on a request, the title can no longer consume the
+result of the potentially canceled request upon completion.</p>
+<h3 id="guarantee">Guarantee</h3>
+<p>The XBOX One and XBOX One S consoles had a minimum guarantee of 40 MB/s. The
+XBOX One X console increased the minimum guarantee to 60 MB/s. These numbers are
+well below the actual hardware limits, which are in the 130 MB/s range. This was
+entirely due to the overhead caused by the operating system.</p>
+<p>DirectStorage removes most of the overhead caused by the operating system. This
+allows a minimum guarantee closer to the hardware limits. The new minimum
+performance guarantee is 2.0 GB/s over a 250 ms window for raw data. The use of
+decompression on the content will push the final bandwidth higher.</p>
+<p>Future XBOX consoles will support the addition of dynamic user-installable
+drives that are also NVMe based. The same minimum performance guarantee that's
+provided for the internal drive is also provided for the user-installable drive.</p>
+<h2 id="api-overview">API overview</h2>
+<p>The DirectStorage interfaces follow the same pattern as the Direct3D interfaces.
+The title initially obtains a singleton factory. The factory is used to create
+request queues and open files—each of these objects have a mapping
+directly to the hardware. Individual requests are then enqueued into a queue to
+be submitted to the hardware.</p>
+<h3 id="idstoragefactoryx">IDStorageFactoryX</h3>
+<p><code>IDStorageFactoryX</code> is the main interface for creating queues, opening files, and
+submitting pending requests.</p>
+<p>The <code>IDStorageFactoryX </code>object has the following methods.</p>
+<ul>
+<li><p><a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx/methods/idstoragefactoryx_openfile?view=gdk-2610" data-linktype="relative-path">OpenFile</a></p>
+<ul>
+<li>Creates an <code>IDStorageFileX </code>object, which represents one file.</li>
+</ul>
+</li>
+<li><p><a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx/methods/idstoragefactoryx_createqueue?view=gdk-2610" data-linktype="relative-path">CreateQueue</a></p>
+<ul>
+<li>Creates an <code>IDStorageQueueX</code> object. Used to create read requests.</li>
+</ul>
+</li>
+<li><p><a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx/methods/idstoragefactoryx_createstatusarray?view=gdk-2610" data-linktype="relative-path">CreateStatusArray</a></p>
+<ul>
+<li>Creates an <code>IDStorageStatusArray</code> object, which manages completion status
+flags.</li>
+</ul>
+</li>
+<li><p><a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx/methods/idstoragefactoryx_setcpuaffinity?view=gdk-2610" data-linktype="relative-path">SetCPUAffinity</a></p>
+<ul>
+<li>Restricts DirectStorage's out-of-calling-thread work to a title-defined set
+of CPU cores.</li>
+<li><strong>NOTE</strong> DirectStorage tries to do most of the work in
+the calling thread. Out-of-calling-thread work only happens when it can't be
+done in the calling thread. Examples are as follows.
+<ul>
+<li>The underlying resource pipeline is full during <code>IDStorageQueueX::Submit</code>,
+and not all requests in the queue can be pushed forward. The remaining
+requests will be processed later when the resources free up, and it's
+done in a DirectStorage worker thread.</li>
+<li>Processing of requests completion into <code>ID3DFence</code> or <code>IDStorageStatusArray</code>.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx/methods/idstoragefactoryx_setdebugflags?view=gdk-2610" data-linktype="relative-path">SetDebugFlags</a></p>
+<ul>
+<li>Controls whether DirectStorage would do additional validations at request
+enqueue time to aid debugging.</li>
+</ul>
+</li>
+<li><p><a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx/methods/idstoragefactoryx_setstagingbuffersize?view=gdk-2610" data-linktype="relative-path">SetStagingBufferSize</a></p>
+<ul>
+<li>Sets the size of staging buffer used to temporarily store content loaded
+from the storage device before it's decrypted/decompressed. If only
+memory sourced queues are used, the staging buffer can be 0 sized.</li>
+</ul>
+</li>
+</ul>
+<h3 id="idstoragefactoryx1">IDStorageFactoryX1</h3>
+<p>The <code>IDStorageFactoryX1</code> interface extends the <code>IDStorageFactoryX</code> interface by
+a <a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx1/methods/idstoragefactoryx1_getstats?view=gdk-2610" data-linktype="relative-path">GetStats</a> method.</p>
+<ul>
+<li><a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx1/methods/idstoragefactoryx1_getstats?view=gdk-2610" data-linktype="relative-path">GetStats</a>
+<ul>
+<li>Gets the DirectStorage statistics. This function can be used to integrate
+DirectStorage with existing diagnostic and telemetry pipelines.
+It does minimal processing and thus can be called often. The statistics
+don't include Win32 file IO operations.</li>
+</ul>
+</li>
+</ul>
+<h3 id="idstoragefactoryx2">IDStorageFactoryX2</h3>
+<p>The <code>IDStorageFactoryX2</code> interface extends the `IDStorageFactoryX1 interface by
+a <a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx2/methods/idstoragefactoryx_createqueue1?view=gdk-2610" data-linktype="relative-path">CreateQueue1</a> method.</p>
+<ul>
+<li><a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx2/methods/idstoragefactoryx_createqueue1?view=gdk-2610" data-linktype="relative-path">CreateQueue1</a>
+<ul>
+<li>Creates an <code>IDStorageQueueX2</code> object. Uses a new structure to allow
+additional options on queue creation, including the ability to override
+the auto-submit feature of a queue.</li>
+</ul>
+</li>
+</ul>
+<h3 id="idstoragefilex">IDStorageFileX</h3>
+<p>All files need to be initially opened by DirectStorage through the
+<code>IDStorageFactoryX</code> object. This is equivalent to using <code>CreateFile</code> in the Win32
+API interfaces.</p>
+<p>Files are opened with the <code>FILE_SHARED_READ</code> permission. If needed, titles can
+simultaneously open the file using the Win32 APIs provided the proper
+permissions are respected. During development, both loose and packaged deployments are supported.</p>
+<p>Files are either closed by explicitly calling the <a href="../../../../reference/system/dstorage/interfaces/idstoragefilex/methods/idstoragefilex_close?view=gdk-2610" data-linktype="relative-path">Close</a>
+function on the file object or when the last reference to the matching
+<code>IDStorageFileX</code> object is released. However, all outstanding I/O operations must
+be complete before the file can be closed. This means that both methods to close
+a file will block until all outstanding I/O operations on that file have completed.</p>
+<p>The game can obtain a Win32 handle to a file represented by an <code>IDStorageFileX</code> object
+by calling the <a href="../../../../reference/system/dstorage/interfaces/idstoragefilex/methods/idstoragefilex_gethandle?view=gdk-2610" data-linktype="relative-path">GetHandle</a> function.
+The handle is opened with <code>GENERIC_READ</code> permissions and <code>FILE_SHARE_READ</code> sharing mode.
+It can be used for querying the file's size and so on. The handle should be closed
+with <code>CloseHandle()</code> when it's no longer needed.</p>
+<h3 id="idstoragequeuex">IDStorageQueueX</h3>
+<p>Read requests are submitted to the NVMe through an <code>IDStorageQueueX</code> object.
+However, the requests aren't submitted to the device until the title calls
+<a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_submit?view=gdk-2610" data-linktype="relative-path">Submit</a> on the queue, or one of the Enqueue methods
+filled more than half of the queue's capacity since last submission and triggers
+an automatic submission. Submissions are handled as a single transition to the
+next stage in the pipeline. This allows the title to control when the CPU cost
+happens for transition between the title and the kernel.</p>
+<p><code>IDStorageQueueX</code> objects have four properties.</p>
+<ul>
+<li><p><a href="../../../../reference/system/dstorage/enums/dstorage_request_source_type?view=gdk-2610" data-linktype="relative-path">SourceType</a></p>
+<ul>
+<li>Specifies whether the queue can receive file-sourced requests or
+memory-sourced requests.</li>
+</ul>
+</li>
+<li><p><a href="../../../../reference/system/dstorage/enums/dstorage_priority?view=gdk-2610" data-linktype="relative-path">Priority</a></p>
+<ul>
+<li>The priority of all requests submitted to the queue: real-time, high, normal, or low.</li>
+<li>Memory-sourced queues must be created with real-time priority.</li>
+<li>Requests are processed in a weighted round-robin order based on priority.</li>
+<li>Win32 requests are processed at the normal priority level.</li>
+</ul>
+</li>
+<li><p><strong>Capacity</strong></p>
+<ul>
+<li>The maximum number of outstanding requests the queue can hold.</li>
+<li>Attempting to enqueue a request when the queue is at capacity will block
+until entries are completed by the hardware.</li>
+<li>The amount of memory needed for a queue is approximately queue capacity
+multiplied by the size of a <code>DSTORAGE_REQUEST</code>.</li>
+</ul>
+</li>
+<li><p><strong>Name</strong></p>
+<ul>
+<li>This is purely to aid in debugging. The name isn't used by any of the
+DirectStorage code but is visible in developer tooling, such as
+<a href="../../../../tools/tools-console/pix/pix-directstorage?view=gdk-2610" data-linktype="relative-path">PIX (NDA topic)</a>.</li>
+</ul>
+</li>
+</ul>
+<p>The hardware will process requests asynchronously to achieve the highest
+throughput. However, unlike Win32, the title is notified of completion in FIFO
+order. On notification of completion, it's guaranteed that all previous requests
+to the same queue have also completed.</p>
+<h3 id="idstoragequeuex1">IDStorageQueueX1</h3>
+<p>The <code>IDStorageQueueX1</code> interface extends the <code>IDStorageQueueX</code> interface with the
+<a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex1/methods/idstoragequeuex_enqueuesetevent?view=gdk-2610" data-linktype="relative-path">EnqueueSetEvent</a> method.</p>
+<h3 id="idstoragequeuex2">IDStorageQueueX2</h3>
+<p>The <code>IDStorageQueueX2</code> interface extends the `IDStorageQueueX1 interface with the <a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx2/methods/idstoragefactoryx_createqueue1?view=gdk-2610" data-linktype="relative-path">CreateQueue1</a> method.</p>
+<p>And one additional property.</p>
+<ul>
+<li><a href="../../../../reference/system/dstorage/structs/dstorage_queue_options?view=gdk-2610" data-linktype="relative-path">Options</a>
+<ul>
+<li>Flags that are used to control the behaviour of the Queue, including disabling auto-submit.</li>
+</ul>
+</li>
+</ul>
+<h3 id="enqueuerequest">EnqueueRequest</h3>
+<p>This interface is functionally the same as the Win32 <code>ReadFile</code> interface.
+Individual read requests are created and submitted to the queue. The main
+difference is that DirectStorage allows many requests to be queued up before
+submission, supports hardware decompression, and supports cancellation.</p>
+<p>Requests have several main properties.</p>
+<p><strong>Source of the request</strong><br>
+Depending on the combination of <code>Options.SourceType</code> and
+<code>Options.SourceIsPhysicalPages</code>, DirectStorage uses one of the following three
+groups of properties to specify where the source data exists.</p>
+<ul>
+<li><p><strong>File</strong> and <strong>FileOffset</strong></p>
+<ul>
+<li>This group is used when <code>Options.SourceType</code> is <code>DSTORAGE_REQUEST_SOURCE_FILE</code></li>
+<li><strong>File</strong> is previously opened with <code>IDStorageFactoryX::OpenFile</code>.</li>
+<li><strong>FileOffset</strong> needs to be 16-byte aligned if decompression is used, or
+has no alignment requirement if decompression isn't used.
+<ul>
+<li>This is a major change from Win32, which required 4 KiB alignment within
+the file for asynchronous reads.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><strong>Source</strong></p>
+<ul>
+<li>This group is used when <code>Options.SourceType</code> is <code>DSTORAGE_REQUEST_SOURCE_MEMORY</code>
+and <code>Options.SourceIsPhysicalPages</code> is <code>FALSE</code>.</li>
+<li>The memory buffer holding data to be decompressed.</li>
+</ul>
+</li>
+<li><p><strong>SourcePageArray</strong> and <strong>SourcePageOffset</strong></p>
+<ul>
+<li>This group is used when <code>Options.SourceType</code> is <code>DSTORAGE_REQUEST_SOURCE_MEMORY</code>
+and <code>Options.SourceIsPhysicalPages</code> is <code>TRUE</code>.</li>
+<li>Similar to <code>Source</code>, but provides the source memory buffer in the form of an
+array of 64 KB physical pages and the byte offset in the first page.</li>
+<li>Physical 64 KB pages can be allocated by <code>XMemAllocatePhysicalPages</code>.</li>
+</ul>
+</li>
+</ul>
+<p><strong>SourceSize</strong></p>
+<ul>
+<li>Size, in bytes, of the source data to be read, either from a memory buffer
+or from a file.</li>
+</ul>
+<p><strong>IntermediateSize</strong></p>
+<ul>
+<li>When both <code>zlib</code> and <code>BCPACK</code>decompression are enabled in this request,
+<code>IntermediateSize</code> is used to specify the intermediate size that the source
+data zlib-decompresses to (and BCPACK-decompresses from).</li>
+<li>Otherwise, it should be set to 0.</li>
+</ul>
+<p><strong>Destination of the request</strong><br>
+Depending on <code>Options.DestinationIsPhysicalPages</code>, DirectStorage uses one of the
+following two groups of properties to specify where the destination exists.</p>
+<ul>
+<li><p><strong>Destination</strong></p>
+<ul>
+<li>This group is used when <code>Options.DestinationIsPhysicalPages</code> is <code>FALSE</code>.</li>
+<li>The destination buffer for the final loaded data.</li>
+<li>Decompression happens using shared internal buffers and can be considered
+in-place.</li>
+</ul>
+</li>
+<li><p><strong>DestinationPageArray</strong> and <strong>DestinationPageOffset</strong></p>
+<ul>
+<li>This group is used when <code>Options.DestinationIsPhysicalPages</code> is <code>TRUE</code>.</li>
+<li>Similar to <code>Destination</code> but provides the destination memory buffer in the
+form of an array of 64 KB physical pages and the byte offset in the first
+page.</li>
+<li>Physical 64 KB pages can be allocated by <code>XMemAllocatePhysicalPages</code>.</li>
+</ul>
+</li>
+</ul>
+<p><strong>DestinationSize</strong></p>
+<ul>
+<li>Expected size, in bytes, of the final loaded content. The destination must
+must contain sufficient space to accommodate the operation.</li>
+<li>The size must be equal to <strong>SourceSize</strong> when decompression isn't used, or
+be greater than <strong>SourceSize</strong> when decompression is used.</li>
+</ul>
+<p><strong>CancellationTag</strong></p>
+<ul>
+<li>An arbitrary 64-bit tag that's defined by the title.</li>
+<li>This tag is used as a mask for cancellation requests.</li>
+</ul>
+<p><strong>Name</strong></p>
+<ul>
+<li>Optional string to aid in debugging. The Name can appear in developer
+tooling, such as such as <a href="../../../../tools/tools-console/pix/pix-directstorage?view=gdk-2610" data-linktype="relative-path">PIX (NDA topic)</a>, or in the error record
+obtained from <code>IDStorageQueueX::RetrieveErrorRecord</code>. The <code>Name</code> string needs to
+be accessible through the lifetime of the request.</li>
+</ul>
+<p><strong>Options</strong></p>
+<ul>
+<li><strong>ZlibDecompress</strong>
+<ul>
+<li>Indicates the data needs to be decompressed by using the RFC 1950
+decompression standard.</li>
+</ul>
+</li>
+<li><strong>BcpackMode</strong>
+<ul>
+<li>Indicates which mode of <code>BCPACK</code> should be used to decompress the data.</li>
+<li>None is a valid option and means that the data isn't <code>BCPACK</code> compressed.</li>
+</ul>
+</li>
+<li><strong>SwizzleMode</strong>
+<ul>
+<li>Indicates how the final data should be swizzled in memory.</li>
+</ul>
+</li>
+<li><strong>DestinationIsPhysicalPages</strong>
+<ul>
+<li>Indicates the destination buffer is specified using
+<strong>DestinationPageArray</strong> and <strong>DestinationPageOffset</strong> instead of
+<strong>Destination</strong>.</li>
+</ul>
+</li>
+<li><strong>SourceType</strong>
+<ul>
+<li>A request can either be memory-sourced, and thus has the <code>Source</code>/
+<code>SourcePageArray</code> and <code>SourcePageOffset</code> properties, or file-sourced, and thus
+has the <code>File</code>/<code>FileOffset</code> properties.</li>
+</ul>
+</li>
+<li><strong>SourceIsPhysicalPages</strong>
+<ul>
+<li>Indicates the source buffer is specified using <strong>SourcePageArray</strong>
+and <strong>SourcePageOffset</strong> instead of <strong>Source</strong>.</li>
+</ul>
+</li>
+</ul>
+<h3 id="enqueuestatusenqueuesignalenqueuesetevent">EnqueueStatus/EnqueueSignal/EnqueueSetEvent</h3>
+<p>Requests can be enqueued and treated as a series of related requests. This is
+done by enqueuing for notification when processing has reached a certain point
+in the queue. Notifications are processed only when all previous read requests
+have completed. This guarantees data is immediately available from all previous
+requests.</p>
+<p>The title has two polling methods and one wait method for notification. The
+title can insert an <code>ID3D12Fence</code> object or an <code>IDStorageStatusArrayX</code> object or a
+set event operation. The <code>ID3D12Fence</code> behaves as expected for an <code>ID3D12Fence</code>
+object. A title thread can wait on an <code>Event</code>, the CPU can poll the fence, and the
+GPU can poll the fence. The <code>IDStorageStatusArrayX</code> object allows polling for
+completion by the CPU and access to possible read failures. The <code>EnqueueSetEvent</code>
+method allows a title thread to wait for the specified event instead of polling.
+This differs from <code>ID3D12Fence::SetEventOnCompletion</code> as the XBOX implementation
+of <code>ID3D12Fence::SetEventOnCompletion</code> spins on the fence until it's signaled,
+thus consuming the CPU hardware thread until the signal, whereas <code>EnqueueSetEvent</code>
+allows the title thread to use <code>WaitForSingleObject</code>/<code>WaitForMultipleObjects</code> to
+yield the CPU to other threads until the event is signaled.</p>
+<p>As previously mentioned, all requests are completed in order, even if the underlying
+hardware decides to reorder them for performance. Notifications aren't signaled
+until all previous enqueued requests on the queue have completed.</p>
+<h3 id="decompression-1">Decompression</h3>
+<p>Decompression is handled with dedicated hardware. This removes the CPU overhead
+from traditional decompression algorithms. DirectStorage allocates a fixed block
+of memory during initialization to use as a working buffer for decompression.
+This allows for in-place decompression and removes the need to hold both the
+compressed and decompressed data in memory at the same time.</p>
+<p>The decompression hardware supports three modes of operation. The modes aren't
+mutually exclusive so any combination of modes can be specified. Decompression
+modes are applied in the following order: <code>DEFLATE</code>, <code>BCPACK</code>, and <code>Swizzle</code>.</p>
+<ul>
+<li><p><code>ZLibDecompress</code></p>
+<ul>
+<li>This is the <a href="https://www.ietf.org/rfc/rfc1950.txt" data-linktype="external">IETF RFC 1950</a> compression standard.</li>
+</ul>
+</li>
+<li><p><code>BCPack</code></p>
+<ul>
+<li><code>BCPack</code> is a custom entropy coder designed specifically for BCn data.
+Generally, what this means is that color endpoints are separated from
+palette indices (that is, weights) and compressed using a rANS algorithm.</li>
+</ul>
+</li>
+<li><p><code>Swizzle</code></p>
+<ul>
+<li><code>Swizzle</code> and shuffle modes can provide additional optimizations in content pipelines.</li>
+</ul>
+</li>
+</ul>
+<p>When high entropy data is compressed, it's possible for the compression to
+actually grow the size. Conversely, the corresponding decompression will shrink
+in size. DirectStorage doesn't allow shrinking decompression, and it's up to
+the title to detect high entropy data that's incompressible and avoid
+compressing on such assets. For further details, see the guide to <a href="directstorage-compression?view=gdk-2610" data-permissioned-type="private" data-linktype="relative-path" class="private-link-indicator">Optimizing
+Compressed Content using DirectStorage and XBTC (NDA topic)<span class="visually-hidden">Authorization required</span></a>.</p>
+<h3 id="staging-buffer">Staging buffer</h3>
+<p>DirectStorage internally uses a buffer to stage all content read from the raw
+NVMe storage before it performs operations such as decryption and
+decompression. This staging buffer allows the NVMe drive and the decryption/decompression silicon to work in a pipeline in parallel. It defaults to 32 MiB
+and is allocated when the first DirectStorage factory pointer is retrieved.</p>
+<p>If a title uses DirectStorage for only memory-to-memory decompression
+operations, the staging buffer isn't necessary, and
+<a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx/methods/idstoragefactoryx_setstagingbuffersize?view=gdk-2610" data-linktype="relative-path">SetStagingBufferSize</a> can be called
+to set the staging buffer size to 0.</p>
+<p>The current release of DirectStorage supports staging buffer sizes of 0, 16, 20, 24, 28 and 32 MiB. A smaller than default value size will save memory for the title, but might impact the overall read performance.</p>
+<p><strong>NOTE:</strong> <a href="../../../../reference/system/dstorage/interfaces/idstoragefactoryx/methods/idstoragefactoryx_setstagingbuffersize?view=gdk-2610" data-linktype="relative-path">SetStagingBufferSize</a>
+can only be called when no <code>IDStorageQueueX</code> object nor <code>IDStorageFileX</code> object exists, otherwise it will throw an error.</p>
+<h3 id="cancelrequestswithtag">CancelRequestsWithTag</h3>
+<p>DirectStorage supports cancellation of requests. Each request has a title-
+defined 64-bit tag associated with it. The purpose is to serve as a bitmask for
+which requests to cancel. The title supplies a mask and a value for
+cancellation. The queue will attempt to cancel all requests that match the
+criteria: <code>tag &amp; mask == value</code>.</p>
+<p>Cancellation is a best-effort operation. Depending on where the request is in
+the pipeline, it might not be possible to cancel. For example, the request could
+be undergoing decompression by the hardware, which can't be canceled. The API
+returns immediately and doesn't block waiting for all canceled requests to be
+processed. Titles must wait until a later notification in the queue is signaled
+before freeing the resources that are associated with canceled requests.</p>
+<p>Care must be taken to avoid adding requests to a queue at the same time
+<a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_cancelrequestswithtag?view=gdk-2610" data-linktype="relative-path">CancelRequestsWithTag</a> is being called.
+In this case, the behavior is undefined. However, requests added to the queue
+after the call to <a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_cancelrequestswithtag?view=gdk-2610" data-linktype="relative-path">CancelRequestsWithTag</a>
+has returned won't be canceled even if the criteria are matched. Only previously
+enqueued requests will be canceled.</p>
+<h3 id="geterroreventretrieveerrorrecord">GetErrorEvent/RetrieveErrorRecord</h3>
+<p>If a read causes an error, that read is marked as completed. Future
+notifications in the queue aren't blocked from signaling. Notification of errors
+is handled through an <code>Event</code> object associated with the queue that can be
+retrieved with <a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_geterrorevent?view=gdk-2610" data-linktype="relative-path">GetErrorEvent</a>. The title can
+use <strong>WaitForSingleObject</strong> on the <code>Event</code> returned by
+<a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_geterrorevent?view=gdk-2610" data-linktype="relative-path">GetErrorEvent</a>. If the event is signaled,
+the title can get the first error since the last call to
+the <a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_retrieveerrorrecord?view=gdk-2610" data-linktype="relative-path">RetrieveErrorRecord</a> function
+by calling the <a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_retrieveerrorrecord?view=gdk-2610" data-linktype="relative-path">RetrieveErrorRecord</a>
+function.</p>
+<p>The error record returned by
+<a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_retrieveerrorrecord?view=gdk-2610" data-linktype="relative-path">RetrieveErrorRecord</a> only contains data
+for the first failed request in the queue since the last
+<a href="../../../../reference/system/dstorage/interfaces/idstoragequeuex/methods/idstoragequeuex_retrieveerrorrecord?view=gdk-2610" data-linktype="relative-path">RetrieveErrorRecord</a>. The data in the
+error record is undefined if the error <code>Event</code> isn't signaled or the data has
+already been retrieved.</p>
+<h3 id="query">Query</h3>
+<p>Obtains information about the queue. It includes the <a href="../../../../reference/system/dstorage/structs/dstorage_queue_desc?view=gdk-2610" data-linktype="relative-path">DSTORAGE_QUEUE_DESC</a> or <a href="../../../../reference/system/dstorage/structs/dstorage_queue_desc1?view=gdk-2610" data-linktype="relative-path">DSTORAGE_QUEUE_DESC1</a>
+structures used for queue's creation as well as the number of empty slots
+and number of entries that need to be enqueued to trigger automatic
+submission.</p>
+<h2 id="best-practices">Best Practices</h2>
+<p>The same best practices advice given for Win32 also applies to DirectStorage.
+The thresholds for optimal performance have changed radically.</p>
+<h3 id="read-sizes">Read sizes</h3>
+<p>The original advice for a rotational disk was to read in at least 128 KiB
+blocks. The performance continues to increase with larger block sizes. 512
+KiB-sized blocks achieved the best performance.</p>
+<p>The lack of moving parts on the NVMe creates a much lower threshold. The read
+performance has a large jump starting with 32 KiB reads and starts to top out
+with 64 KiB. Reading larger than this doesn't increase performance. This means
+that less effort needs to be made to merge data into larger blocks in the
+package for optimal performance.</p>
+<p>Above 512 KiB, if decompression is used, prefer smaller but more requests in
+parallel, over a single huge request. A single huge request will force the
+decompression to be serialized, while multiple concurrent requests allow
+multiple decompression hardware units to work in parallel and achieve full
+throughput.</p>
+<p>In the October 2022 release of the Microsoft Game Development Kit (GDK), the maximum single request
+size has been increased from 32 MiB as destination to 1 GiB for combined (source plus
+destination) memory usage. It's provided to ease porting from other storage APIs
+that allow large read sizes. But the previous size recommendation for achieving
+maximum throughput still remains the same, because large requests don't allow
+multiple decompression hardware units to work in parallel.</p>
+<h3 id="order">Order</h3>
+<p>Previously with rotational disks, effort was spent to order the location of
+reads on the disk. The ideal situation was to read from sequential locations on
+the disk. This created the minimum amount of movement by the disk head, which
+removed seek-time as a factor. Doing this could increase performance by an order
+of magnitude. There was even benefit in submitting random reads sorted by
+location, and in some cases, 2x faster.</p>
+<p>It's still useful to order read requests to be as sequential as possible on an
+NVMe drive. The NVMe drive reads in 64 KiB-aligned blocks. Because of this,
+there can be wasted bandwidth reading unused sections of a 64 KiB block. If a
+read request is only for 4 KiB, there will be 60 KiB of wasted bandwidth. The
+NVMe will reuse that extra 60 KiB to satisfy other pending requests if possible.
+For example, if you have two sequential reads, one for 32 KiB followed by 8 KiB,
+there's still only one 64 KiB read from the drive.</p>
+<h3 id="queue-management">Queue management</h3>
+<p>The recommendation with rotation disks was to have a queue size between 12 and
+16. There was no benefit with a larger queue depth, and the performance
+reduction from using smaller queue depths was significant.</p>
+<p>The NVMe specification says an NVMe drive should support multiple queues with a
+depth of up to 65,536 entries per queue. DirectStorage supports this requirement,
+thus allowing the title to submit thousands of requests at once.</p>
+<p>Previously with rotational disks, titles would buffer pending requests to keep a
+queue depth in the 12 to 16 range. The recommendation for DirectStorage is to
+not buffer requests, but enqueue requests as soon as they're created. The entire
+system is a pipeline, and title buffering will create bubbles in the pipeline,
+which can seriously hurt performance.</p>
+<p>Another recommendation is to create a queue with a capacity at least four times
+the largest number of requests created per frame. This should allow enough
+capacity so new requests can be added without stalling, waiting for existing
+requests to complete.</p>
+<h3 id="notification-management">Notification management</h3>
+<p>In general, the fewer notification requests added to the queue the better. The
+recommendation is to find a balance between title needs and keeping enqueued
+notification requests to a minimum. Enqueuing a notification after each request
+will only hurt overall performance due to the increased overhead of processing
+of those notifications.</p>
+<p>One example might be grouping on content. For example, SFS textures, terrain
+needs (for example, mesh and texture), and actor needs (for example, mesh,
+texture, and animation). This allows a single notification to be bound to the
+availability of all assets that are needed to create an object.</p>
+<p>The choice between using an <code>ID3D12Fence</code> versus a status array is dependent on
+the title needs. Does the data need to be used immediately by the GPU? Is it
+acceptable for the checking thread to suspend until reads are done? Is polling
+periodically good enough because data can only be processed at certain points in
+the frame?</p>
+<h3 id="considerations">Considerations</h3>
+<p>With the potential of a much higher number of requests in flight, some care must
+be taken to avoid creating bottlenecks in other parts of the title. The costs
+for the title to manage the requests could quickly overwhelm the savings
+achieved by DirectStorage. The recommendation is to look at all the supporting
+code per request and determine what can be minimized.</p>
+<p>Does each request require the allocation of a new memory block?</p>
+<ul>
+<li>The memory system has overhead to find a new block and update internal lists.</li>
+<li>Consider reusing memory blocks as much as possible.</li>
+</ul>
+<p>Is a lock required to update managers?</p>
+<ul>
+<li>Creates more contention as more updates are performed.</li>
+<li>Consider going lockless as much as possible.</li>
+</ul>
+<p>Is speculative loading used?</p>
+<ul>
+<li>Cancellation is supported, which could lead to creating more requests.</li>
+<li>However, memory needs to be available for the speculation.</li>
+<li>Consider hard limits on speculation thresholds.</li>
+</ul>
+<h2 id="see-also">See also</h2>
+<p><a href="../directstorage-toc?view=gdk-2610" data-linktype="relative-path">DirectStorage</a><br>
+<a href="directstorage-white-paper?view=gdk-2610" data-permissioned-type="private" data-linktype="relative-path" class="private-link-indicator">DirectStorage Usage and Internal Details (NDA topic)<span class="visually-hidden">Authorization required</span></a><br>
+<a href="directstorage-compression?view=gdk-2610" data-permissioned-type="private" data-linktype="relative-path" class="private-link-indicator">Optimizing Compressed Content using DirectStorage and XBTC (NDA topic)<span class="visually-hidden">Authorization required</span></a><br>
+<a href="../../../../tools/tools-console/pix/pix-directstorage?view=gdk-2610" data-linktype="relative-path">Analyzing DirectStorage performance (NDA topic)</a></p>
+</div>
+					
+		<div
+			id="ms--inline-notifications"
+			class="margin-block-xs"
+			data-bi-name="inline-notification"
+		></div>
+	 
+		<div
+			id="assertive-live-region"
+			role="alert"
+			aria-live="assertive"
+			class="visually-hidden"
+			aria-relevant="additions"
+			aria-atomic="true"
+		></div>
+		<div
+			id="polite-live-region"
+			role="status"
+			aria-live="polite"
+			class="visually-hidden"
+			aria-relevant="additions"
+			aria-atomic="true"
+		></div>
+	
+					
+		<!-- feedback section -->
+		<section
+			id="site-user-feedback-footer"
+			class="font-size-sm margin-top-md display-none-print display-none-desktop"
+			data-test-id="site-user-feedback-footer"
+			data-bi-name="site-feedback-section"
+		>
+			<hr class="hr" />
+			<h2 id="ms--feedback" class="title is-3">Feedback</h2>
+			<div class="display-flex flex-wrap-wrap align-items-center">
+				<p class="font-weight-semibold margin-xxs margin-left-none">
+					Was this page helpful?
+				</p>
+				<div class="buttons">
+					<button
+						class="thumb-rating-button like button button-primary button-sm"
+						data-test-id="footer-rating-yes"
+						data-binary-rating-response="rating-yes"
+						type="button"
+						title="This article is helpful"
+						data-bi-name="button-rating-yes"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-like"></span>
+						</span>
+						<span>Yes</span>
+					</button>
+					<button
+						class="thumb-rating-button dislike button button-primary button-sm"
+						id="standard-rating-no-button"
+						hidden
+						data-test-id="footer-rating-no"
+						data-binary-rating-response="rating-no"
+						type="button"
+						title="This article is not helpful"
+						data-bi-name="button-rating-no"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-dislike"></span>
+						</span>
+						<span>No</span>
+					</button>
+					<details
+						class="popover popover-top"
+						id="mobile-help-popover"
+						data-test-id="footer-feedback-popover"
+					>
+						<summary
+							class="thumb-rating-button dislike button button-primary button-sm"
+							data-test-id="details-footer-rating-no"
+							data-binary-rating-response="rating-no"
+							title="This article is not helpful"
+							data-bi-name="button-rating-no"
+							aria-pressed="false"
+							data-bi-an="feedback-unhelpful-popover"
+						>
+							<span class="icon" aria-hidden="true">
+								<span class="docon docon-dislike"></span>
+							</span>
+							<span>No</span>
+						</summary>
+						<div
+							class="popover-content width-200 width-300-tablet"
+							role="dialog"
+							aria-labelledby="popover-heading"
+							aria-describedby="popover-description"
+						>
+							<p id="popover-heading" class="font-size-lg margin-bottom-xxs font-weight-semibold">
+								Need help with this topic?
+							</p>
+							<p id="popover-description" class="font-size-sm margin-bottom-xs">
+								Want to try using Ask Learn to clarify or guide you through this topic?
+							</p>
+							
+		<div class="buttons flex-direction-row flex-wrap justify-content-center gap-xxs">
+			<div>
+		<button
+			class="button button-sm border inner-focus display-none margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-test-id="ask-learn-assistant-modal-entry-mobile-feedback"
+			data-ask-learn-modal-entry-feedback
+			data-bi-an=feedback-unhelpful-popover
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-inline-flex display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-modal-entry-tablet-feedback"
+			data-ask-learn-modal-entry-feedback
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-flyout-entry-feedback"
+			data-ask-learn-flyout-entry-show-only
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	</div>
+			<button
+				type="button"
+				class="button button-sm margin-right-xxs"
+				data-help-option="suggest-fix"
+				data-bi-name="feedback-suggest"
+				data-bi-an="feedback-unhelpful-popover"
+				data-test-id="suggest-fix"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-feedback"></span>
+				</span>
+				<span> Suggest a fix? </span>
+			</button>
+		</div>
+	
+						</div>
+					</details>
+				</div>
+			</div>
+		</section>
+		<!-- end feedback section -->
+	
+				</div>
+				
+		<div id="ms--additional-resources-mobile" class="display-none-print">
+			<hr class="hr" hidden />
+			<h2 id="ms--additional-resources-mobile-heading" class="title is-3" hidden>
+				Additional resources
+			</h2>
+			
+		<section
+			id="right-rail-recommendations-mobile"
+			class=""
+			data-bi-name="recommendations"
+			hidden
+		></section>
+	 
+		<section
+			id="right-rail-training-mobile"
+			class=""
+			data-bi-name="learning-resource-card"
+			hidden
+		></section>
+	 
+		<section
+			id="right-rail-events-mobile"
+			class=""
+			data-bi-name="events-card"
+			hidden
+		></section>
+	
+		</div>
+	 
+		<div
+			id="article-metadata-footer"
+			data-bi-name="article-metadata-footer"
+			data-test-id="article-metadata-footer"
+			class="page-metadata-container"
+		>
+			<hr class="hr" />
+			<ul class="metadata page-metadata" data-bi-name="page info" lang="en-us" dir="ltr">
+				<li class="visibility-hidden-visual-diff">
+			<span class="badge badge-sm text-wrap-pretty">
+				<span>Last updated on <local-time format="twoDigitNumeric"
+		datetime="2026-11-13T08:00:00.000Z"
+		data-article-date-source="calculated"
+		class="is-invisible"
+	>
+		2026-11-13
+	</local-time></span>
+			</span>
+		</li>
+			</ul>
+		</div>
+	
+			</div>
+		
+				</main>
+				<aside
+					id="layout-body-aside"
+					class="layout-body-aside  "
+					data-bi-name="aside"
+					aria-label="Additional resources"
+			  >
+					
+		<div
+			id="ms--additional-resources"
+			class="right-container padding-sm display-none display-block-desktop height-full"
+			data-bi-name="pageactions"
+		>
+			<div id="affixed-right-container" data-bi-name="right-column">
+				
+		<nav
+			id="side-doc-outline"
+			class="doc-outline border-bottom padding-bottom-xs margin-bottom-xs scrollbar-width-thin"
+			data-bi-name="intopic toc"
+			aria-label="In this article"
+		>
+			<h3>In this article</h3>
+		</nav>
+	
+				<!-- Feedback -->
+				
+		<section
+			id="ms--site-user-feedback-right-rail"
+			class="font-size-sm display-none-print"
+			data-test-id="site-user-feedback-right-rail"
+			data-bi-name="site-feedback-right-rail"
+		>
+			<div class="display-flex flex-wrap-wrap align-items-center">
+				<p class="font-weight-semibold margin-xxs margin-left-none">
+					Was this page helpful?
+				</p>
+				<div class="display-flex flex-wrap-nowrap">
+					<button
+						class="thumb-rating-button like inner-focus"
+						data-test-id="right-rail-rating-yes"
+						data-binary-rating-response="rating-yes"
+						type="button"
+						title="This article is helpful"
+						aria-label="This article is helpful"
+						data-bi-name="button-rating-yes"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-like"></span>
+						</span>
+					</button>
+					<button
+						class="thumb-rating-button dislike inner-focus"
+						id="right-rail-no-button"
+						hidden
+						data-test-id="right-rail-rating-no"
+						data-binary-rating-response="rating-no"
+						type="button"
+						title="This article is not helpful"
+						aria-label="This article is not helpful"
+						data-bi-name="button-rating-no"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-dislike"></span>
+						</span>
+					</button>
+					<details class="popover popover-right" id="help-popover" data-test-id="feedback-popover">
+						<summary
+							tabindex="0"
+							class="thumb-rating-button dislike inner-focus"
+							data-test-id="details-right-rail-rating-no"
+							data-binary-rating-response="rating-no"
+							title="This article is not helpful"
+							aria-label="This article is not helpful"
+							data-bi-name="button-rating-no"
+							aria-pressed="false"
+							data-bi-an="feedback-unhelpful-popover"
+						>
+							<span class="icon" aria-hidden="true">
+								<span class="docon docon-dislike"></span>
+							</span>
+						</summary>
+						<div
+							class="popover-content width-200 width-300-tablet"
+							role="dialog"
+							aria-labelledby="popover-heading-right-rail"
+							aria-describedby="popover-description-right-rail"
+						>
+							<p
+								id="popover-heading-right-rail"
+								class="font-size-lg margin-bottom-xxs font-weight-semibold"
+							>
+								Need help with this topic?
+							</p>
+							<p id="popover-description-right-rail" class="font-size-sm margin-bottom-xs">
+								Want to try using Ask Learn to clarify or guide you through this topic?
+							</p>
+							
+		<div class="buttons flex-direction-row flex-wrap justify-content-center gap-xxs">
+			<div>
+		<button
+			class="button button-sm border inner-focus display-none margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-test-id="ask-learn-assistant-modal-entry-mobile-feedback"
+			data-ask-learn-modal-entry-feedback
+			data-bi-an=feedback-unhelpful-popover
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-inline-flex display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-modal-entry-tablet-feedback"
+			data-ask-learn-modal-entry-feedback
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-flyout-entry-feedback"
+			data-ask-learn-flyout-entry-show-only
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	</div>
+			<button
+				type="button"
+				class="button button-sm margin-right-xxs"
+				data-help-option="suggest-fix"
+				data-bi-name="feedback-suggest"
+				data-bi-an="feedback-unhelpful-popover"
+				data-test-id="suggest-fix"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-feedback"></span>
+				</span>
+				<span> Suggest a fix? </span>
+			</button>
+		</div>
+	
+						</div>
+					</details>
+				</div>
+			</div>
+		</section>
+	
+			</div>
+		</div>
+	
+			  </aside> <section
+					id="layout-body-flyout"
+					class="layout-body-flyout "
+					data-bi-name="flyout"
+			  >
+					 <div
+	class="height-full border-left background-color-body-medium"
+	id="ask-learn-flyout"
+></div>
+			  </section> <div class="layout-body-footer " data-bi-name="layout-footer">
+		<footer
+			id="footer"
+			data-test-id="footer"
+			data-bi-name="footer"
+			class="footer-layout padding-xs padding-sm-desktop has-default-focus border-top"
+			role="contentinfo"
+		>
+			<div class="display-flex gap-xs flex-wrap-wrap is-full-height padding-right-lg-desktop">
+				
+		<a
+			data-mscc-ic="false"
+			href="#"
+			data-bi-name="select-locale"
+			class="locale-selector-link flex-shrink-0 button button-sm button-clear external-link-indicator"
+			id=""
+			title=""
+			><span class="icon" aria-hidden="true"
+				><span class="docon docon-world"></span></span
+			><span class="local-selector-link-text">en-us</span></a
+		>
+	 <div class="ccpa-privacy-link" data-ccpa-privacy-link hidden>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://aka.ms/yourcaliforniaprivacychoices"
+			data-bi-name="your-privacy-choices"
+			class="button button-sm button-clear flex-shrink-0 external-link-indicator"
+			id=""
+			title=""
+			>
+		<svg
+			xmlns="http://www.w3.org/2000/svg"
+			viewBox="0 0 30 14"
+			xml:space="preserve"
+			height="16"
+			width="43"
+			aria-hidden="true"
+			focusable="false"
+		>
+			<path
+				d="M7.4 12.8h6.8l3.1-11.6H7.4C4.2 1.2 1.6 3.8 1.6 7s2.6 5.8 5.8 5.8z"
+				style="fill-rule:evenodd;clip-rule:evenodd;fill:#fff"
+			></path>
+			<path
+				d="M22.6 0H7.4c-3.9 0-7 3.1-7 7s3.1 7 7 7h15.2c3.9 0 7-3.1 7-7s-3.2-7-7-7zm-21 7c0-3.2 2.6-5.8 5.8-5.8h9.9l-3.1 11.6H7.4c-3.2 0-5.8-2.6-5.8-5.8z"
+				style="fill-rule:evenodd;clip-rule:evenodd;fill:#06f"
+			></path>
+			<path
+				d="M24.6 4c.2.2.2.6 0 .8L22.5 7l2.2 2.2c.2.2.2.6 0 .8-.2.2-.6.2-.8 0l-2.2-2.2-2.2 2.2c-.2.2-.6.2-.8 0-.2-.2-.2-.6 0-.8L20.8 7l-2.2-2.2c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0l2.2 2.2L23.8 4c.2-.2.6-.2.8 0z"
+				style="fill:#fff"
+			></path>
+			<path
+				d="M12.7 4.1c.2.2.3.6.1.8L8.6 9.8c-.1.1-.2.2-.3.2-.2.1-.5.1-.7-.1L5.4 7.7c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0L8 8.6l3.8-4.5c.2-.2.6-.2.9 0z"
+				style="fill:#06f"
+			></path>
+		</svg>
+	
+			<span>Your Privacy Choices</span></a
+		>
+	
+	</div>
+				<div class="flex-shrink-0">
+		<div class="dropdown has-caret-up">
+			<button
+				data-test-id="theme-selector-button"
+				class="dropdown-trigger button button-clear button-sm inner-focus theme-dropdown-trigger"
+				aria-controls="{{ themeMenuId }}"
+				aria-haspopup="true"
+				aria-expanded="false"
+				data-bi-name="theme"
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-sun"></span></span>
+				<span>Theme</span>
+				<span class="icon expanded-indicator" aria-hidden="true">
+					<span class="docon docon-chevron-down-light"></span>
+				</span>
+			</button>
+			<div class="dropdown-menu" id="{{ themeMenuId }}" role="menu">
+				<ul class="theme-selector padding-xxs" data-test-id="theme-dropdown-menu" role="none">
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="light"
+							tabindex="-1"
+						>
+							<span class="theme-light margin-right-xxs">
+								<span
+									class="theme-selector-icon border display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> Light </span>
+						</button>
+					</li>
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="dark"
+							tabindex="-1"
+						>
+							<span class="theme-dark margin-right-xxs">
+								<span
+									class="border theme-selector-icon display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> Dark </span>
+						</button>
+					</li>
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="high-contrast"
+							tabindex="-1"
+						>
+							<span class="theme-high-contrast margin-right-xxs">
+								<span
+									class="border theme-selector-icon display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> High contrast </span>
+						</button>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+			</div>
+			<ul class="links" data-bi-name="footerlinks">
+				<li class="manage-cookies-holder" hidden=""></li>
+				<li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/principles-for-ai-generated-content"
+			data-bi-name="aiDisclaimer"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>AI Disclaimer</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/previous-versions/"
+			data-bi-name="archivelink"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Previous Versions</a
+		>
+	
+	</li> <li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog"
+			data-bi-name="bloglink"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Blog</a
+		>
+	
+	</li> <li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/contribute"
+			data-bi-name="contributorGuide"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Contribute</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://go.microsoft.com/fwlink/?LinkId=521839"
+			data-bi-name="privacy"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Privacy</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://go.microsoft.com/fwlink/?linkid=2259814"
+			data-bi-name="consumer-health-privacy"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Consumer Health Privacy</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/legal/termsofuse"
+			data-bi-name="termsofuse"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Terms of Use</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://www.microsoft.com/legal/intellectualproperty/Trademarks/"
+			data-bi-name="trademarks"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Trademarks</a
+		>
+	
+	</li>
+				<li>&copy; Microsoft 2026</li>
+			</ul>
+		</footer>
+	</footer>
+			</body>
+		</html>
